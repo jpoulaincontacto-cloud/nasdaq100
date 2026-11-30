@@ -1,144 +1,145 @@
 /* Datos del panel. La tarea diaria reescribe SOLO este fichero. */
 window.PANEL = {
-  "fecha": "Viernes 27 de noviembre de 2026",
+  "fecha": "Lunes 30 de noviembre de 2026",
   "actualizado": "08:10 (Madrid)",
   "contrato": "MNQZ26",
   "contrato_nombre": "Micro E-mini Nasdaq-100 · dic. 2026 (último día de negociación: 18 dic; rollover a MNQH27 unos días antes)",
   "horas": [
-    { "n": "Balanza comercial", "v": "14:30" },
     { "n": "Apertura cash", "v": "15:30" },
-    { "n": "Cierre (corto)", "v": "19:00" }
+    { "n": "PMI de Chicago", "v": "15:45" },
+    { "n": "Cierre", "v": "22:00" }
   ],
   "precio": {
-    "premarket": "≈ 26.571",
-    "cambio": "≈ +470 · +1,8 % (sobre el cierre festivo del jueves)",
+    "premarket": "—",
+    "cambio": "≈ +1,2 % (SquawkNews, 07:15 Madrid)",
     "dir": "up",
-    "cierre_ayer": "≈ 26.101 (jueves, sesión festiva) · 26.013 (miércoles)",
-    "gap": "≈ +470 pts (≈ +558 sobre el miércoles, alcista)",
-    "gap_mnq": "≈ +940 $ por contrato MNQ"
+    "cierre_ayer": "— (futuro) · Nasdaq 100 cash 26.726,39 (viernes)",
+    "gap": "≈ +1,2 % (≈ +320 pts estimados, alcista)",
+    "gap_mnq": "≈ +640 $ por contrato MNQ (estimado)"
   },
   "sesgo": {
     "dir": "up",
-    "titulo": "Alcista de corto plazo (sesión corta)",
-    "confianza": 2,
-    "texto": "El miércoles el Nasdaq 100 llegó a caer ≈ 4,6 % por la mañana (futuro en 25.027,5, cerca del mínimo del ciclo) y cerró solo −0,64 % (26.047): una fuerte reversión al alza con compras en caída. En la sesión festiva y esta madrugada el futuro NQ sube ≈ 1,8 % (≈ 26.571) y Asia acompaña (Kospi +4,2 %, Shanghai +3,2 %, Nikkei +2 %, Hang Seng +2,1 %). Pero ojo: hoy la sesión es corta (cierre a las 19:00 Madrid) y con poco volumen, el PCE subyacente salió por encima (3,3 %), la subida de la Fed de diciembre está casi descontada y EE. UU. propone nuevos aranceles (Sección 301) a 14 socios. El precio está justo en la zona de resistencia que marca la estructura diaria (26.351).",
-    "condicion": "Alcista mientras aguante 26.146–26.170 (pivote alcista). Aceptación sobre 26.351 rompe la secuencia de máximos decrecientes → 26.451–26.514 y 26.569–26.603; pérdida de 26.146 → 25.905–26.011."
+    "titulo": "Alcista de corto plazo",
+    "confianza": 3,
+    "texto": "El rebote sigue: el viernes el Nasdaq 100 subió un 2,61 % (26.726) en la sesión corta, con los 11 sectores al alza, SOX +4,7 % y Anthropic de vuelta sobre su precio de salida (91,88 $, +11 %). El S&P 500 tuvo su mejor semana desde abril de 2025 (+5,6 %) y el VIX bajó a 23,8. Esta madrugada el futuro NQ sube ≈ 1–1,3 % y Asia acompaña con fuerza (Kospi +4,8 %, Taiex +4,1 %, Nikkei +2,2 % hasta 60.000). En contra: la subida de la Fed del 9 de diciembre está prácticamente descontada (CME 97 %), el 10 años volvió al 4,94 % y el viernes llega el empleo de noviembre. El precio entra en la zona 27.000–27.137, que marca el último máximo decreciente: superarla sería el primer giro alcista de verdad.",
+    "condicion": "Alcista mientras aguante 26.638–26.710. Cierre diario sobre 27.137 → giro alcista de fondo (27.394–27.430 y 27.838); pérdida de 26.638 → 26.351–26.400."
   },
   "ayer": {
-    "titulo": "Qué pasó el miércoles · 25 nov (jueves cerrado)",
-    "etiqueta": "Nasdaq −0,62 %",
-    "dir": "dn",
-    "resumen": "Gran reversión al alza en víspera de Acción de Gracias: el Nasdaq llegó a caer un 4,6 % y el S&P 500 un 3,2 %, pero cerraron casi planos. Nasdaq 100 −0,64 % (26.046,90), Nasdaq −0,62 % (23.585,80), S&P 500 −0,25 % (7.182,78), Dow +0,33 % (50.182,95; borró una caída de más de 1.100 puntos) y Russell 2000 +0,71 % (2.704,06). Amplitud positiva: 370 valores al alza y 128 a la baja. Lideraron materiales (+2,07 %), inmobiliario (+0,92 %) y comunicaciones (+0,89 %); a la cola, tecnología (−0,83 %), salud (−0,56 %) y consumo discrecional (−0,20 %). Nvidia −3,91 % (S&P Global puso su rating AA en vigilancia negativa), Amazon −3,12 %, Alphabet −2,13 %, Meta +3,40 %; Anthropic +1,07 % (82,79 $). Datos: PCE 3,8 % a/a (en línea), subyacente 3,3 % (est. 3,2 %); PIB del T3 revisado al 4,3 %. Bono a 10 años 4,85 % (−6 pb), Brent 94,61 $ (+3,5 %; ataque hutí a la refinería saudí de Ras Tanura), oro 3.534,70 $, VIX 28,29 (llegó a superar 34), índice del dólar 103,71, bitcoin ≈ 60.100. Futuro NQ: cierre 26.013 (−1 %), máx. 26.350,75, mín. 25.027,5.",
+    "titulo": "Qué pasó el viernes · 27 nov (sesión corta)",
+    "etiqueta": "Nasdaq +2,31 %",
+    "dir": "up",
+    "resumen": "Rebote generalizado en la sesión de Black Friday (cierre a las 19:00): los 11 sectores subieron y el S&P 500 cerró su mejor semana desde abril de 2025 (+5,6 %). Nasdaq 100 +2,61 % (26.726,39), Nasdaq +2,31 % (24.129,50), S&P 500 +1,60 % (7.297,49), Dow +1,18 % (50.774,94) y Russell 2000 +1,71 % (2.750,30). Lideraron tecnología (+2,80 %), consumo discrecional (+2,11 %) y comunicaciones (+1,99 %). SOX +4,69 %, Sandisk +15,96 %, Tesla +5,22 % (400 $), Amazon +3,96 %, Broadcom +3,82 %, Meta +3,13 %, Nvidia +0,80 %, Microsoft +0,60 %; Anthropic +10,98 % (91,88 $). Bonos vendidos: 10 años 4,94 % (+9 pb), 2 años 4,69 % (+8 pb). Oro +3,75 % (3.668,50 $), plata +9,1 %, Brent 95,44 $, VIX 23,81 (−15,8 %), índice del dólar 104,04, bitcoin ≈ 59.750. Futuro NQ: cierre y máx./mín.: —.",
     "indices": [
-      { "n": "Nasdaq", "v": "−0,62 %", "dir": "dn" },
-      { "n": "S&P 500", "v": "−0,25 %", "dir": "dn" },
-      { "n": "Dow", "v": "+0,33 %", "dir": "up" },
-      { "n": "Russell 2000", "v": "+0,71 %", "dir": "up" }
+      { "n": "Nasdaq", "v": "+2,31 %", "dir": "up" },
+      { "n": "S&P 500", "v": "+1,60 %", "dir": "up" },
+      { "n": "Dow", "v": "+1,18 %", "dir": "up" },
+      { "n": "Russell 2000", "v": "+1,71 %", "dir": "up" }
     ]
   },
   "noticias": [
-    { "t": "Reversión al alza el miércoles: el Nasdaq llegó a caer un 4,6 % y cerró −0,6 %; el futuro NQ marcó 25.027,5, cerca del mínimo del ciclo", "v": "NDX −0,64 %", "dir": "up" },
-    { "t": "Los futuros suben en la sesión festiva y Asia acompaña: Kospi +4,2 %, Shanghai +3,2 %, Hang Seng +2,1 %, Nikkei +2 %", "v": "NQ ≈ +1,8 %", "dir": "up" },
-    { "t": "PCE subyacente de octubre 3,3 % (est. 3,2 %) y PIB del T3 revisado al 4,3 %: la subida de la Fed de diciembre, casi segura", "v": "3,3 %", "dir": "dn" },
-    { "t": "EE. UU. propone nuevos aranceles (Sección 301) a 14 socios, entre ellos China, la UE, Japón e India", "v": "aranceles", "dir": "dn" },
-    { "t": "S&P Global pone en vigilancia negativa el rating AA de Nvidia", "v": "NVDA −3,91 %", "dir": "dn" },
-    { "t": "Ataque hutí a la refinería saudí de Ras Tanura: el crudo sube con fuerza", "v": "Brent ≈ 97 $", "dir": "dn" }
+    { "t": "El S&P 500 cierra su mejor semana desde abril de 2025 (+5,6 %) y el VIX baja a 23,8", "v": "+5,6 %", "dir": "up" },
+    { "t": "Rebote de memoria, almacenamiento y óptica: Sandisk +16 %, SOX +4,7 %; Anthropic vuelve sobre su precio de salida", "v": "ANT +10,98 %", "dir": "up" },
+    { "t": "Asia sigue el rebote de la IA: Kospi +4,8 %, Taiex +4,1 %, el Nikkei toca 60.000", "v": "Kospi +4,8 %", "dir": "up" },
+    { "t": "La subida de la Fed del 9 de diciembre, prácticamente descontada (CME 97,4 %)", "v": "97 %", "dir": "dn" },
+    { "t": "Ataques a petroleros cerca de Ormuz y a la refinería saudí de Jazan mantienen alerta al crudo", "v": "Brent ≈ 92 $ (feb.)", "dir": "dn" },
+    { "t": "Semana de empleo: ISM manufacturero (martes), ADP (miércoles), ISM de servicios (jueves) y nóminas (viernes)", "v": "4 dic", "dir": "" }
   ],
-  "noticias_nota": "Futuro NQ: Investing.com (26.571, +1,8 %, a las 03:18 Madrid); la barra de cotización de la misma página daba 26.731 (+2,6 %) más tarde. Cierre y rango del miércoles: Proptraderz. El cierre de la sesión festiva del jueves (≈ 26.101) está calculado a partir del %. Cierres de índices: Capp Notes. Asia: AP.",
+  "noticias_nota": "Futuro NQ: SquawkNews (+1,20 % a las 07:15 Madrid; entre +0,64 % y +1,30 % durante la noche) y ChainCatcher (+1 %). No he encontrado el nivel exacto del futuro: el gap en puntos es una estimación. Cierres del viernes: Capp Notes (resumen asistido por IA). Asia: NordFX (≈ 06:35 Madrid).",
   "estructura": {
-    "h4": "Bajista con señal de suelo. La tendencia desde el récord de octubre (31.616,5) sigue marcando máximos decrecientes en diario (27.838 → 27.137 → 27.036 → 26.350,75), pero el miércoles el precio barrió por debajo de 25.510 y se dio la vuelta desde 25.027,5 sin perder el mínimo del ciclo (24.976,5): es un posible doble suelo. Para romper la secuencia bajista hace falta un cierre sobre 26.351; para hablar de giro alcista de fondo, recuperar 27.137.",
-    "h1": "Alcista de corto plazo: máximos y mínimos crecientes desde 25.027,5 y gap nocturno sobre el pivote alcista (26.146–26.170). El precio está en la zona de peligro 26.350–26.400 y por encima de ella hay resistencias en 26.436–26.451, 26.500–26.514 y 26.569–26.603. Un retroceso que respete 26.146–26.170 sería de compra; perderlo devolvería el precio a la zona 25.905–26.011."
+    "h4": "Giro alcista en marcha. Tras el doble suelo en 24.976,5–25.027,5 (20 y 25 nov), el precio ha superado la zona 26.351–26.400 y el viernes cerró cerca de 26.726. Esta madrugada se acerca a 27.000–27.137, el último máximo decreciente de la secuencia bajista desde el récord (31.616,5). Un cierre diario por encima de 27.137 sería el primer máximo creciente en diario y confirmaría el giro; un rechazo ahí mantendría la tendencia de fondo bajista.",
+    "h1": "Alcista: máximos y mínimos crecientes desde 25.027,5 y gap nocturno al alza. El precio está entre las resistencias de Proptraderz 26.826–26.965 y la zona 27.000–27.137. Un retroceso que respete 26.638–26.710 sería de compra; perderlo abriría 26.500–26.514 y 26.351–26.400. Máx./mín. nocturnos: —."
   },
   "fuerza": [
-    { "n": "Kospi (hoy)", "v": "+4,2 %", "pct": 100, "dir": "up" },
-    { "n": "Meta (miér.)", "v": "+3,40 %", "pct": 81, "dir": "up" },
-    { "n": "Shanghai (hoy)", "v": "+3,2 %", "pct": 76, "dir": "up" },
-    { "n": "Materiales (miér.)", "v": "+2,07 %", "pct": 49, "dir": "up" },
-    { "n": "Nikkei (hoy)", "v": "+2,0 %", "pct": 48, "dir": "up" },
-    { "n": "Futuro NQ (noche)", "v": "≈ +1,8 %", "pct": 43, "dir": "up" },
-    { "n": "Nasdaq 100 (miér.)", "v": "−0,64 %", "pct": 15, "dir": "dn" },
-    { "n": "Tecnología (miér.)", "v": "−0,83 %", "pct": 20, "dir": "dn" },
-    { "n": "Amazon (miér.)", "v": "−3,12 %", "pct": 74, "dir": "dn" },
-    { "n": "Nvidia (miér.)", "v": "−3,91 %", "pct": 93, "dir": "dn" }
+    { "n": "Sandisk (vie.)", "v": "+15,96 %", "pct": 100, "dir": "up" },
+    { "n": "Anthropic (vie.)", "v": "+10,98 %", "pct": 69, "dir": "up" },
+    { "n": "Tesla (vie.)", "v": "+5,22 %", "pct": 33, "dir": "up" },
+    { "n": "Kospi (hoy)", "v": "+4,8 %", "pct": 30, "dir": "up" },
+    { "n": "SOX (vie.)", "v": "+4,69 %", "pct": 29, "dir": "up" },
+    { "n": "Taiex (hoy)", "v": "+4,1 %", "pct": 26, "dir": "up" },
+    { "n": "Tecnología (vie.)", "v": "+2,80 %", "pct": 18, "dir": "up" },
+    { "n": "Nasdaq 100 (vie.)", "v": "+2,61 %", "pct": 16, "dir": "up" },
+    { "n": "Futuro NQ (noche)", "v": "≈ +1,2 %", "pct": 8, "dir": "up" },
+    { "n": "Utilities y salud (vie.)", "v": "+0,28 %", "pct": 2, "dir": "up" }
   ],
-  "fuerza_nota": "Sectores, índices y valores del miércoles: Capp Notes; Asia, hoy (AP); futuro NQ: Investing.com. El miércoles la amplitud fue positiva pese a la caída del Nasdaq.",
+  "fuerza_nota": "Sectores, índices y valores del viernes: Capp Notes; Asia, hoy (NordFX); futuro NQ: SquawkNews. El viernes subieron los 11 sectores.",
   "niveles": [
-    { "n": "Resistencia 4 · Proptraderz", "v": "26.638–26.710", "tipo": "r" },
-    { "n": "Resistencia 3 · Proptraderz", "v": "26.569–26.603", "tipo": "r" },
-    { "n": "Precio premarket (03:18 Madrid)", "v": "≈ 26.571", "tipo": "precio" },
-    { "n": "Resistencia 2 · Proptraderz", "v": "26.500–26.514", "tipo": "r" },
-    { "n": "Resistencia 1 · fuerza / máx. del miércoles", "v": "26.351–26.400", "tipo": "r" },
-    { "n": "Cierre del jueves (sesión festiva, estimado)", "v": "≈ 26.101", "tipo": "ref" },
-    { "n": "Soporte 1 · pivote alcista", "v": "26.146–26.170", "tipo": "s" },
-    { "n": "Soporte 2 · zona de estrangulamiento / cierre del miércoles", "v": "25.905–26.013", "tipo": "s" },
-    { "n": "Soporte 3 · Proptraderz", "v": "25.800–25.850", "tipo": "s" },
-    { "n": "Soporte 4 · pivote bajista / debilidad", "v": "25.510–25.533", "tipo": "s" },
-    { "n": "Soporte 5 · mínimo del ciclo", "v": "24.976,5–25.027,5", "tipo": "s" }
+    { "n": "Resistencia 4 · máx. decreciente previo (Proptraderz)", "v": "27.810–27.838", "tipo": "r" },
+    { "n": "Resistencia 3 · Proptraderz", "v": "27.394–27.430", "tipo": "r" },
+    { "n": "Resistencia 2 · giro alcista diario (Proptraderz)", "v": "27.085–27.137", "tipo": "r" },
+    { "n": "Resistencia 1 · último máx. decreciente", "v": "27.000–27.036", "tipo": "r" },
+    { "n": "Cierre Nasdaq 100 cash (viernes)", "v": "26.726,39", "tipo": "precio" },
+    { "n": "Soporte 1 · Proptraderz", "v": "26.638–26.710", "tipo": "s" },
+    { "n": "Soporte 2 · Proptraderz", "v": "26.500–26.514", "tipo": "s" },
+    { "n": "Soporte 3 · antigua resistencia clave", "v": "26.351–26.400", "tipo": "s" },
+    { "n": "Soporte 4 · pivote alcista del 26 nov", "v": "26.146–26.170", "tipo": "s" },
+    { "n": "Soporte 5 · doble suelo", "v": "24.976,5–25.027,5", "tipo": "s" }
   ],
-  "niveles_nota": "Niveles del futuro NQ (diciembre): Proptraderz (plan del 26–27 nov), con cierre, máximo y mínimo del miércoles. Nota: el precio de esta madrugada ya está por encima de 26.351–26.514, así que esas zonas pasan a ser primeros soportes si el precio se mantiene arriba. RSI: —.",
+  "niveles_nota": "Niveles del futuro NQ (diciembre): Proptraderz (plan del 26–27 nov). No he encontrado niveles nuevos publicados hoy ni el nivel exacto del futuro: la referencia de precio es el cierre cash del Nasdaq 100. RSI: —.",
   "escenarios": {
-    "principal": { "titulo": "Escenario principal · continuación del rebote en sesión corta", "dir": "up", "texto": "Con Asia al alza y el doble suelo del miércoles, el precio aguanta sobre 26.351–26.400 y busca 26.638–26.710 y 26.826–26.833 antes del cierre anticipado (19:00). Volumen bajo: los movimientos pueden ser bruscos.", "gatillo": "Gatillo: retroceso que respete 26.351–26.400 y cierre de 30 min por encima tras la apertura cash (15:30)" },
-    "alternativo": { "titulo": "Alternativo · se vende el gap en la resistencia diaria", "dir": "dn", "texto": "La zona 26.351–26.400 frena otra vez al precio (máximo decreciente) y, con poco volumen y titulares de aranceles, el gap se cierra hacia 26.146–26.170 y 25.905–26.013.", "gatillo": "Gatillo: cierre de 30 min bajo 26.351 sin recuperación" },
-    "invalidacion": "Invalidación: cierre de 4H bajo 25.905 anula el rebote (→ 25.510); cierre diario sobre 26.351 rompe la secuencia de máximos decrecientes (→ 27.000–27.137)."
+    "principal": { "titulo": "Escenario principal · ataque a la zona de giro 27.000–27.137", "dir": "up", "texto": "El impulso del viernes y de Asia lleva al precio a probar 27.000–27.137. Si cierra el día por encima, se confirma el giro alcista y se abre 27.394–27.430. Hoy solo hay datos menores (PMI de Chicago, 15:45).", "gatillo": "Gatillo: cierre de 30 min sobre 27.137 con retesteo que aguante, tras la apertura cash (15:30)" },
+    "alternativo": { "titulo": "Alternativo · rechazo en el máximo decreciente", "dir": "dn", "texto": "La zona 27.000–27.137 frena el rebote (como el 16 y 19 nov) y el precio retrocede hacia 26.638–26.710 y 26.500 antes del empleo del viernes.", "gatillo": "Gatillo: rechazo en 27.000–27.137 y cierre de 30 min bajo 26.900" },
+    "invalidacion": "Invalidación: cierre de 4H bajo 26.351 anula el giro alcista (→ 26.146 y 25.905); cierre diario sobre 27.137 lo confirma (→ 27.430 y 27.838)."
   },
   "intermercado": [
-    { "n": "Brent", "v": "≈ 97,3", "c": "+0,8 % hoy · +3,5 % el miércoles · WTI 86,2", "dir": "up" },
-    { "n": "Bono 10A EE. UU.", "v": "4,85 %", "c": "−6 pb (cierre miér.) · 2A 4,61 %", "dir": "dn" },
-    { "n": "Oro", "v": "3.534,70", "c": "−0,7 % (cierre miér.; tocó < 3.500)", "dir": "dn" },
-    { "n": "USD/JPY", "v": "159,33", "c": "+0,1 % · EUR/USD 1,0982", "dir": "up" },
-    { "n": "VIX", "v": "28,29", "c": "+7,3 % (cierre miér.; máx. ≈ 35)", "dir": "dn" },
-    { "n": "Bitcoin", "v": "≈ 60.100", "c": "+0,6 % (miér.)", "dir": "up" }
+    { "n": "Brent", "v": "≈ 91,9 (feb.)", "c": "+1,2 % hoy · ene. 95,44 el viernes · WTI +1,3 %", "dir": "up" },
+    { "n": "Bono 10A EE. UU.", "v": "4,94 %", "c": "+9 pb (cierre vie.) · 2A 4,69 %", "dir": "up" },
+    { "n": "Oro", "v": "≈ 3.656", "c": "+0,1 % a +0,8 % hoy · +3,75 % el viernes", "dir": "up" },
+    { "n": "USD/JPY", "v": "—", "c": "plano · EUR/USD 1,0921 · DXY ≈ 104,0", "dir": "" },
+    { "n": "VIX", "v": "23,81", "c": "−15,8 % (cierre vie.)", "dir": "up" },
+    { "n": "Bitcoin", "v": "≈ 60.100", "c": "+0,9 % hoy", "dir": "up" }
   ],
-  "globales": "Asia sube con la IA tras el festivo en EE. UU.: Kospi +4,2 % (4.906,93), Shanghai +3,2 % (3.586,30), Hang Seng +2,1 % (22.682,64), Nikkei +2,0 % (58.628,59; Tokyo Electron y Advantest se dieron la vuelta al alza), ASX +0,8 % (8.833,60). Preocupa el efecto de los nuevos aranceles de EE. UU. en la región. Europa abre a las 09:00. Índice del dólar 103,71.",
+  "globales": "Asia sigue el rebote tecnológico: Kospi +4,8 % (5.151), Taiex +4,1 % (40.922), Nikkei +2,2 % (60.000), ASX +1,1 % (8.929), Shanghai +1,0 % (3.642), Hang Seng +0,7 % (22.842). China: PMI manufacturero oficial 49,4 (49,3 previo), aún en contracción. En España, los partidos de derecha logran mayoría absoluta en las elecciones anticipadas del domingo. Europa abre a las 09:00; hoy, IPC preliminar alemán (14:00).",
   "agenda": [
-    { "h": "14:30", "e": "Balanza comercial de EE. UU.", "imp": "medio" },
-    { "h": "15:30", "e": "Apertura de Wall Street (sesión corta)", "imp": "medio" },
-    { "h": "19:00", "e": "Cierre anticipado de Wall Street (futuros: 19:15)", "imp": "medio" },
-    { "h": "Todo el día", "e": "Black Friday: primeras lecturas del consumo en EE. UU.", "imp": "bajo" },
-    { "h": "Próx. semana", "e": "Empleo de noviembre (viernes 4 dic) e ISM (horas: —)", "imp": "alto" },
-    { "h": "18 dic", "e": "Último día de negociación de MNQZ26; rollover a MNQH27 unos días antes", "imp": "medio" },
-    { "h": "8–9 dic", "e": "Próximo FOMC: subida de 25 pb casi descontada", "imp": "alto" }
+    { "h": "14:00", "e": "IPC preliminar de Alemania (previo 2,8 % a/a)", "imp": "medio" },
+    { "h": "15:30", "e": "Apertura de Wall Street", "imp": "medio" },
+    { "h": "15:45", "e": "PMI de Chicago (previo 55,3)", "imp": "bajo" },
+    { "h": "22:00", "e": "Cierre de Wall Street", "imp": "bajo" },
+    { "h": "1 dic", "e": "ISM manufacturero (16:00) · IPC preliminar de la eurozona", "imp": "alto" },
+    { "h": "2–3 dic", "e": "ADP (miércoles, 14:15) · ISM de servicios (jueves, 16:00)", "imp": "medio" },
+    { "h": "4 dic", "e": "Empleo de noviembre (nóminas y paro, 14:30)", "imp": "alto" },
+    { "h": "8–9 dic", "e": "FOMC: subida de 25 pb descontada al ≈ 97 %", "imp": "alto" }
   ],
-  "resultados": "Hoy: sin resultados relevantes del Nasdaq 100. La semana que viene: no he encontrado la lista confirmada.",
+  "resultados": "Hoy: no he encontrado resultados relevantes del Nasdaq 100. Los resultados de esta semana no están confirmados en mis fuentes.",
   "pesados": [
-    { "t": "NVDA", "v": "−3,91 % (miér.)", "dir": "dn" },
-    { "t": "AAPL", "v": "+0,43 % (miér.)", "dir": "up" },
-    { "t": "MSFT", "v": "—", "dir": "" },
-    { "t": "AMZN", "v": "−3,12 % (miér.)", "dir": "dn" },
-    { "t": "META", "v": "+3,40 % (miér.)", "dir": "up" },
-    { "t": "GOOGL", "v": "−2,13 % (miér.)", "dir": "dn" },
-    { "t": "TSLA", "v": "−1,18 % (miér.)", "dir": "dn" },
-    { "t": "AVGO", "v": "—", "dir": "" }
+    { "t": "NVDA", "v": "+0,80 % (vie.)", "dir": "up" },
+    { "t": "AAPL", "v": "—", "dir": "" },
+    { "t": "MSFT", "v": "+0,60 % (vie.)", "dir": "up" },
+    { "t": "AMZN", "v": "+3,96 % (vie.)", "dir": "up" },
+    { "t": "META", "v": "+3,13 % (vie.)", "dir": "up" },
+    { "t": "GOOGL", "v": "+0,68 % (vie.)", "dir": "up" },
+    { "t": "TSLA", "v": "+5,22 % (vie.)", "dir": "up" },
+    { "t": "AVGO", "v": "+3,82 % (vie.)", "dir": "up" }
   ],
-  "pesados_nota": "Cierres del miércoles según Capp Notes e Investing.com; MSFT y AVGO: sin dato. No hay premarket publicado a esta hora. Semis el miércoles: SOXX −0,50 %, SMH −1,01 %.",
+  "pesados_nota": "Cierres del viernes según Capp Notes; Apple: sin dato. No hay premarket publicado a esta hora. Semis el viernes: SOX +4,69 %, Sandisk +15,96 %.",
   "analisis": {
     "swing": {
-      "dir": "",
+      "dir": "up",
       "marco": "Diario / 4H · días a semanas",
-      "titulo": "Neutral: posible doble suelo, falta confirmación",
-      "texto": "La tendencia diaria sigue con máximos decrecientes, pero el miércoles el precio barrió por debajo de 25.510 y se dio la vuelta desde 25.027,5 sin perder el mínimo del ciclo (24.976,5): posible doble suelo. Hoy el precio llega a la resistencia clave (26.351). Un cierre diario por encima rompería la secuencia bajista y daría pie a comprar retrocesos; un rechazo claro mantendría el sesgo bajista. Sesión corta y de poco volumen: mejor esperar al cierre semanal para decidir.",
-      "entrada": "Largo: retroceso a 26.351–26.400 tras cierre diario por encima · Corto: rechazo diario en 26.351–26.638",
-      "stop": "Largo: cierre diario bajo 25.905 · Corto: cierre diario sobre 26.710",
-      "objetivos": ["27.000–27.137 (si rompe al alza)", "25.510 (si rechaza)", "24.976"],
-      "alternativa": "Recuperar 27.137 en cierre diario cambiaría el sesgo swing a alcista; perder 24.976 abriría una nueva pata bajista (→ 24.561)."
+      "titulo": "Alcista condicionado: falta romper 27.137",
+      "texto": "El doble suelo en 24.976–25.027 y la mejor semana desde abril de 2025 apuntan a un giro, pero la tendencia diaria todavía no ha hecho un máximo creciente: la prueba está en 27.000–27.137. Estrategia: comprar solo tras un cierre diario por encima de 27.137 (en el retroceso), o en un retroceso a 26.351–26.514 que aguante. El empleo del viernes y la Fed del 9 de diciembre son los riesgos de la semana. Ojo al rollover a MNQH27 a mediados de diciembre.",
+      "entrada": "Retroceso a 27.000–27.137 tras cierre diario por encima, o 26.351–26.514",
+      "stop": "Cierre diario bajo 26.146",
+      "objetivos": ["27.430", "27.838", "28.279"],
+      "alternativa": "Alternativa bajista: rechazo claro en 27.000–27.137 con cierre diario de vuelta bajo 26.351 devolvería el sesgo a bajista (→ 25.905 y 25.510)."
     },
     "intradia": {
       "dir": "up",
       "marco": "15 min / 30 min · solo hoy",
-      "titulo": "Alcista: comprar retrocesos, salir antes de las 19:00",
-      "texto": "Gap alcista en sesión corta. Plan: no perseguir la apertura; comprar un retroceso a 26.351–26.400 que aguante en 15 min (antigua resistencia, ahora soporte) con objetivos en las resistencias de arriba. Cerrar todo antes de las 19:00: no dejar posiciones intradía en el cierre anticipado.",
-      "entrada": "26.351–26.400 (rechazo alcista en 15 min)",
-      "stop": "26.300 (bajo 26.351)",
-      "objetivos": ["26.569–26.603", "26.638–26.710", "26.826–26.833"],
-      "alternativa": "Si el precio cierra 30 min bajo 26.351, se anulan los largos: cortos tácticos hacia 26.146–26.170."
+      "titulo": "Alcista: comprar retrocesos, cuidado en 27.000–27.137",
+      "texto": "Gap alcista con Asia fuerte. Plan: no perseguir la apertura; comprar un retroceso a 26.826–26.900 o 26.638–26.710 que aguante en 15 min. Recoger parte del beneficio en 27.000–27.036 (máximo decreciente). Solo añadir si el precio acepta sobre 27.137 con retesteo.",
+      "entrada": "26.826–26.900 o 26.638–26.710 (rechazo alcista en 15 min)",
+      "stop": "26.590 (bajo 26.638)",
+      "objetivos": ["27.000–27.036", "27.137", "27.263–27.277"],
+      "alternativa": "Si el precio cierra 30 min bajo 26.638, se anulan los largos: cortos tácticos hacia 26.500–26.514 y 26.351."
     },
-    "nota": "Análisis propio a partir de los niveles publicados por Proptraderz (26–27 nov) y la estructura de price action. Sesión corta y de bajo volumen (cierre a las 19:00): conviene reducir tamaño. No incluye tamaño de posición ni gestión de riesgo personal."
+    "nota": "Análisis propio a partir de los niveles publicados por Proptraderz (26–27 nov) y la estructura de price action. Hoy no hay cotización exacta del futuro: los niveles pueden necesitar ajuste en la apertura. No incluye tamaño de posición ni gestión de riesgo personal."
   },
-  "aviso_horario": "Hoy, viernes 27, sesión corta: Wall Street cierra a las 19:00 (Madrid) y los futuros a las 19:15. El lunes 30 vuelve el horario normal (apertura 15:30, cierre 22:00).",
+  "aviso_horario": "",
   "fuentes": [
-    { "n": "Capp Notes (cierre del miércoles)", "url": "https://cappnotes.substack.com/p/closing-look-wednesday-november-25" },
-    { "n": "Proptraderz (niveles del futuro NQ, 26–27 nov)", "url": "https://www.proptraderz.com/nq-daily-trade-plan-2026-11-26-27/" },
-    { "n": "Investing.com (futuros en la sesión festiva)", "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-in-holidaythinned-trade-tech-rebound-in-focus-5052775" },
-    { "n": "AP vía Click2Houston (Asia, crudo y divisas)", "url": "https://www.click2houston.com/business/2026/11/27/asian-shares-mostly-rise-ahead-of-wall-streets-reopening-after-thanksgiving/" }
+    { "n": "Capp Notes (cierre del viernes)", "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026" },
+    { "n": "SquawkNews (futuros de madrugada)", "url": "https://squawknews.com/brief/livecast/2026-11-30" },
+    { "n": "NordFX (Asia, materias primas y agenda)", "url": "https://nordfx.com/market-news/market-pulse-november-30-2026" },
+    { "n": "ChainCatcher (futuros)", "url": "https://www.chaincatcher.com/en/article/2308847" },
+    { "n": "Proptraderz (niveles del futuro NQ, 26–27 nov)", "url": "https://www.proptraderz.com/nq-daily-trade-plan-2026-11-26-27/" }
   ]
 };
