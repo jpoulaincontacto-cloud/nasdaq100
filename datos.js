@@ -1,143 +1,148 @@
 /* Datos del panel. La tarea diaria reescribe SOLO este fichero. */
 window.PANEL = {
-  "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "08:10 (Madrid)",
+  "fecha": "Jueves 3 de diciembre de 2026",
+  "actualizado": "08:12 (Madrid)",
   "contrato": "MNQZ26",
   "contrato_nombre": "Micro E-mini Nasdaq-100 · dic. 2026 (último día de negociación: 18 dic; rollover a MNQH27 unos días antes)",
   "horas": [
-    { "n": "ADP", "v": "14:15" },
+    { "n": "Paro semanal", "v": "14:30" },
     { "n": "Apertura cash", "v": "15:30" },
+    { "n": "ISM servicios", "v": "16:00" },
     { "n": "Cierre", "v": "22:00" }
   ],
   "precio": {
-    "premarket": "≈ 27.246,5",
-    "cambio": "≈ −278 · −1,01 %",
-    "dir": "dn",
-    "cierre_ayer": "≈ 27.524 (martes, futuro, estimado)",
-    "gap": "≈ −278 pts (bajista)",
-    "gap_mnq": "≈ −555 $ por contrato MNQ"
+    "premarket": "≈ 27.532,75 (07:33)",
+    "cambio": "≈ +115 · +0,42 %",
+    "dir": "up",
+    "cierre_ayer": "≈ 27.418 (miércoles, futuro, estimado)",
+    "gap": "≈ +115 pts (alcista)",
+    "gap_mnq": "≈ +230 $ por contrato MNQ"
   },
   "sesgo": {
     "dir": "",
-    "titulo": "Neutral: retroceso tras confirmar el giro",
+    "titulo": "Neutral: rebote nocturno en día de Huang en el Senado",
     "confianza": 2,
-    "texto": "Ayer el Nasdaq subió un 1,31 % (24.800) con los chips y la IA, después de que Trump planteara una posible participación del Gobierno en Nvidia. El futuro NQ cerró ≈ 27.524, por encima de 27.137: primer cierre diario sobre el último máximo decreciente, señal de giro. Pero esta madrugada cae ≈ 1 % (27.246): los datos fuertes (JOLTS en máximos de casi 2,5 años, ISM 55,4) suben las apuestas de una subida de 50 pb de la Fed (≈ 12 %), el 10 años vuelve al 5,07 %, el dólar marca máximos de 21 meses y el yen pasa de 160. Además, los legisladores no quedaron convencidos con las explicaciones de Huang, y Marvell, Okta y Credo caen fuera de hora pese a batir. El retroceso viene a probar la zona de ruptura 27.085–27.137.",
-    "condicion": "Alcista mientras aguante 27.085–27.137 (zona de ruptura). Pérdida de 27.000 → 26.765 y 26.638; recuperar 27.430 → 27.524 y 27.838."
+    "texto": "Ayer hubo rotación: el Dow sumó su séptima subida seguida (+0,63 %), con salud, utilities y consumo básico por encima del +1 %, mientras el Nasdaq cayó un 0,45 % y el Nasdaq 100 un 0,6 %. Nvidia bajó un 3,2 % y el SOX un 2,6 % al ampliarse la investigación del Congreso: el abogado general de Nvidia, Tim Teter, declaró a puerta cerrada y algunos legisladores dicen que contradijo a Huang. Por la noche el futuro llegó a caer un 0,8 % en Asia, pero a las 07:33 sube un 0,42 % (27.533), de nuevo sobre el cierre del martes. El giro diario (cierre sobre 27.137) sigue vigente. Hoy marcan el día Huang en el Senado y el ISM de servicios, con el 10 años en el 5,08 %, el yen en 161 y el empleo mañana.",
+    "condicion": "Alcista sobre 27.394–27.430 (→ 27.524 y 27.810–27.838). Por debajo de 27.085–27.137 vuelve la presión hacia 27.000 y 26.765."
   },
   "ayer": {
-    "titulo": "Qué pasó ayer · martes 1 dic",
-    "etiqueta": "Nasdaq +1,31 %",
-    "dir": "up",
-    "resumen": "Los chips y la IA tiraron del mercado en el primer día de diciembre, después de que Trump planteara una posible participación del Gobierno de EE. UU. en Nvidia. Nasdaq +1,31 % (24.800,05), S&P 500 +0,81 % (7.404,20), Dow +0,22 % (50.935,33) y Russell 2000 +0,54 % (2.766,06). Applied Materials, Arm e Intel subieron más de un 2 %; Vertiv +7,5 %, Corning +7,3 %, Dell +6,6 %, Arista +5,9 %. A la baja, aseguradoras de salud (HCA −4,7 %, Elevance −3,7 %) y Accenture (−4,1 %). Datos fuertes: ISM manufacturero 55,4 y JOLTS 7,739 millones (máximo de casi 2,5 años). El crudo subió ≈ 5 % (WTI ≈ 86 $) por ataques en Ormuz. El 10 años superó el 5 %. Nasdaq 100: cierre —. Futuro NQ: cierre ≈ 27.524 (estimado); máx./mín.: —.",
+    "titulo": "Qué pasó ayer · miércoles 2 dic",
+    "etiqueta": "Nasdaq −0,45 %",
+    "dir": "dn",
+    "resumen": "Sesión de rotación hacia defensivos. Cierres:\n• Dow: +0,63 % (51.257,32), séptima subida seguida, la racha más larga desde mayo de 2025.\n• S&P 500: −0,04 % (7.401,26).\n• Nasdaq: −0,45 % (24.689,01).\n• Nasdaq 100: −0,6 %.\n• Russell 2000: —.\nSalud, utilities y consumo básico subieron más de un 1 %; tecnología, a la baja. Nvidia cayó un 3,2 % y el SOX un 2,6 % por la investigación del Congreso. Macy's se hundió un 15,4 % pese a mejorar su previsión. El ADP de noviembre fue de +76.000 empleos (consenso 80.000; octubre 67.000), un dato moderado. El 10 años cerró en el 5,06 %. Futuro NQ: cierre ≈ 27.418 (estimado); máx./mín.: —.",
     "indices": [
-      { "n": "Nasdaq", "v": "+1,31 %", "dir": "up" },
-      { "n": "S&P 500", "v": "+0,81 %", "dir": "up" },
-      { "n": "Dow", "v": "+0,22 %", "dir": "up" },
-      { "n": "Russell 2000", "v": "+0,54 %", "dir": "up" }
+      { "n": "Nasdaq", "v": "−0,45 %", "dir": "dn" },
+      { "n": "S&P 500", "v": "−0,04 %", "dir": "dn" },
+      { "n": "Dow", "v": "+0,63 %", "dir": "up" },
+      { "n": "Nasdaq 100", "v": "−0,6 %", "dir": "dn" }
     ]
   },
   "noticias": [
-    { "t": "Trump plantea una posible participación del Gobierno en Nvidia; los chips lideran la subida", "v": "Nasdaq +1,31 %", "dir": "up" },
-    { "t": "Datos fuertes: JOLTS en máximos de casi 2,5 años e ISM en 55,4; sube la probabilidad de una subida de 50 pb de la Fed (≈ 12 %)", "v": "10A 5,07 %", "dir": "dn" },
-    { "t": "Los legisladores no quedan convencidos con las explicaciones de Huang en el Congreso", "v": "NVDA", "dir": "dn" },
-    { "t": "Fuera de hora: Marvell (≈ −4 %), Okta (≈ −8 %), Credo (≈ −6 %) y MongoDB (≈ −4 %) caen pese a batir; GitLab +22 %, NetApp +3 %", "v": "MRVL ≈ −4 %", "dir": "dn" },
-    { "t": "El yen pasa de 160 por dólar y Japón amenaza con «medidas decisivas»; el dólar, en máximos de 21 meses", "v": "USD/JPY > 160", "dir": "dn" },
-    { "t": "Según Reuters, Warren Buffett murió el martes a los 96 años", "v": "BRK", "dir": "" }
+    { "t": "Se amplía la investigación sobre Nvidia: los legisladores acusan a Huang de «ceguera deliberada» y su abogado general parece contradecirle; Huang declara hoy en público ante el Comité Bancario del Senado", "v": "NVDA −3,2 %", "dir": "dn" },
+    { "t": "ADP de noviembre: +76.000 empleos (consenso 80.000; octubre 67.000)", "v": "moderado", "dir": "" },
+    { "t": "Rotación hacia defensivos: el Dow encadena siete subidas, su mejor racha desde mayo de 2025", "v": "Dow +0,63 %", "dir": "up" },
+    { "t": "Salesforce: su previsión de ventas queda por debajo de lo esperado (Bloomberg); el futuro cayó en Asia y luego se recuperó", "v": "CRM", "dir": "dn" },
+    { "t": "El yen toca 161,48 por dólar, su nivel más débil desde finales de julio; crece el riesgo de intervención", "v": "USD/JPY ≈ 161", "dir": "dn" },
+    { "t": "FOMC del 8–9 dic: ≈ 92 % de probabilidad de una subida de 25 pb; el empleo del viernes, último gran dato antes de la reunión", "v": "Fed", "dir": "dn" }
   ],
-  "noticias_nota": "Futuro NQ: Reuters vía Investing.com (cotización de la página: 27.246,5, −1,01 %; el texto dice «casi −1 %», sin hora exacta). Cierre del martes calculado a partir de esos datos. Cierres de índices: The Library Estate. Fuera de hora: Investing.com (las cifras del cuerpo del artículo y de su widget no coinciden).",
+  "noticias_nota": "Futuro NQ: Investing.com, 01:33 ET (07:33 Madrid): 27.532,75, +0,42 %. Bloomberg y IC Markets dieron caídas de hasta −0,8 % y −0,4 % horas antes: la noche ha sido volátil. El cierre del miércoles está calculado a partir de esa cotización.",
   "estructura": {
-    "h4": "Giro alcista confirmado, ahora en retroceso. El cierre del martes (≈ 27.524) superó el último máximo decreciente (27.000–27.137): primer máximo creciente en diario desde el récord, tras el doble suelo en 24.976–25.027. Esta madrugada el precio retrocede a 27.246 y se dirige a probar la zona de ruptura 27.085–27.137. Si aguanta como soporte, la estructura alcista de 4H sigue intacta con objetivo en 27.810–27.838 (máximo decreciente previo).",
-    "h1": "Bajista de corto plazo: gap nocturno con mínimos decrecientes desde ≈ 27.524. La zona 27.394–27.430 pasa a ser la primera resistencia; por abajo, 27.085–27.137 y 27.000 son los soportes que no deben perderse para mantener el giro. Máx./mín. nocturnos: —."
+    "h4": "El giro alcista sigue en pie. El martes el futuro cerró ≈ 27.524, sobre el máximo decreciente 27.000–27.137. El miércoles retrocedió (cierre ≈ 27.418) sin perder la zona de ruptura, y esta madrugada vuelve sobre 27.524. Mientras aguanten 27.085–27.137, la estructura de 4H tiene mínimos crecientes y apunta a 27.810–27.838 (máximo decreciente previo).",
+    "h1": "Recuperación nocturna en V: caída de hasta −0,8 % en Asia y rebote hasta ≈ 27.533, sobre 27.394–27.430. Esa zona pasa a soporte de corto plazo. Arriba, 27.810–27.838. Máx./mín. nocturnos: —."
   },
   "fuerza": [
-    { "n": "GitLab (fuera de hora)", "v": "≈ +22 %", "pct": 100, "dir": "up" },
-    { "n": "Vertiv (mar.)", "v": "+7,52 %", "pct": 34, "dir": "up" },
-    { "n": "Dell (mar.)", "v": "+6,64 %", "pct": 30, "dir": "up" },
-    { "n": "Arista (mar.)", "v": "+5,94 %", "pct": 27, "dir": "up" },
-    { "n": "Nasdaq (mar.)", "v": "+1,31 %", "pct": 6, "dir": "up" },
-    { "n": "Kospi (hoy)", "v": "+0,9 %", "pct": 4, "dir": "up" },
-    { "n": "Hang Seng (hoy)", "v": "−0,8 %", "pct": 4, "dir": "dn" },
-    { "n": "Futuro NQ (noche)", "v": "−1,01 %", "pct": 5, "dir": "dn" },
-    { "n": "Marvell (fuera de hora)", "v": "≈ −4 %", "pct": 18, "dir": "dn" },
-    { "n": "Okta (fuera de hora)", "v": "≈ −8 %", "pct": 36, "dir": "dn" }
+    { "n": "SoftBank (hoy)", "v": "+9,2 %", "pct": 100, "dir": "up" },
+    { "n": "Tokyo Electron (hoy)", "v": "+6,4 %", "pct": 70, "dir": "up" },
+    { "n": "Kospi (hoy)", "v": "+3,1 %", "pct": 34, "dir": "up" },
+    { "n": "Nikkei (hoy)", "v": "+1,6 %", "pct": 17, "dir": "up" },
+    { "n": "Dow (mié.)", "v": "+0,63 %", "pct": 7, "dir": "up" },
+    { "n": "Futuro NQ (07:33)", "v": "+0,42 %", "pct": 5, "dir": "up" },
+    { "n": "Nasdaq 100 (mié.)", "v": "−0,6 %", "pct": 7, "dir": "dn" },
+    { "n": "Hang Seng (hoy)", "v": "−1,0 %", "pct": 11, "dir": "dn" },
+    { "n": "SOX (mié.)", "v": "−2,6 %", "pct": 28, "dir": "dn" },
+    { "n": "Nvidia (mié.)", "v": "−3,2 %", "pct": 35, "dir": "dn" },
+    { "n": "Macy's (mié.)", "v": "−15,4 %", "pct": 100, "dir": "dn" }
   ],
-  "fuerza_nota": "Valores del martes: The Library Estate; fuera de hora: Investing.com; Asia y futuro NQ: Reuters vía Investing.com.",
+  "fuerza_nota": "Asia: AP, sesión en curso. EE. UU.: Investing.com y Bloomberg (Swissinfo).",
   "niveles": [
-    { "n": "Resistencia 3 · máx. decreciente previo (Proptraderz)", "v": "27.810–27.838", "tipo": "r" },
-    { "n": "Cierre de ayer (futuro, estimado)", "v": "≈ 27.524", "tipo": "ref" },
-    { "n": "Resistencia 2 · Proptraderz", "v": "27.394–27.430", "tipo": "r" },
-    { "n": "Resistencia 1 · Proptraderz", "v": "27.263–27.277", "tipo": "r" },
-    { "n": "Precio premarket", "v": "≈ 27.246,5", "tipo": "precio" },
-    { "n": "Soporte 1 · zona de ruptura (giro diario)", "v": "27.085–27.137", "tipo": "s" },
-    { "n": "Soporte 2 · nivel de confirmación", "v": "27.000", "tipo": "s" },
-    { "n": "Soporte 3 · liquidación del 27 nov", "v": "26.765", "tipo": "s" },
-    { "n": "Soporte 4 · Proptraderz", "v": "26.638–26.710", "tipo": "s" }
+    { "n": "Resistencia 2 · máx. decreciente previo (Proptraderz)", "v": "27.810–27.838", "tipo": "r" },
+    { "n": "Precio premarket (07:33)", "v": "≈ 27.532,75", "tipo": "precio" },
+    { "n": "Resistencia 1 / pivote · cierre del martes", "v": "≈ 27.524", "tipo": "r" },
+    { "n": "Cierre de ayer (futuro, estimado)", "v": "≈ 27.418", "tipo": "ref" },
+    { "n": "Soporte 1 · Proptraderz", "v": "27.394–27.430", "tipo": "s" },
+    { "n": "Soporte 2 · Proptraderz", "v": "27.263–27.277", "tipo": "s" },
+    { "n": "Soporte 3 · zona de ruptura (giro diario)", "v": "27.085–27.137", "tipo": "s" },
+    { "n": "Soporte 4 · nivel de confirmación", "v": "27.000", "tipo": "s" },
+    { "n": "Soporte 5 · liquidación del 27 nov", "v": "26.765", "tipo": "s" }
   ],
-  "niveles_nota": "Niveles del futuro NQ (diciembre): Proptraderz (26–27 nov) y Orderflowfutures (30 nov). No he encontrado niveles nuevos publicados hoy. Cierre del martes calculado a partir de la cotización y el % de Investing. RSI: —.",
+  "niveles_nota": "Niveles del futuro NQ (diciembre): Proptraderz (26–27 nov) y Orderflowfutures (30 nov). No he encontrado niveles nuevos publicados hoy. Cierres del futuro calculados a partir de la cotización y el % de Investing. RSI: —.",
   "escenarios": {
-    "principal": { "titulo": "Escenario principal · retesteo de la ruptura y rebote", "dir": "up", "texto": "El retroceso nocturno llega a 27.085–27.137, la zona que se rompió ayer, y aguanta como soporte. El precio rebota hacia 27.394–27.430 y vuelve a 27.524. ADP (14:15) es el dato del día.", "gatillo": "Gatillo: rechazo alcista en 27.085–27.137 y cierre de 30 min sobre 27.277 tras la apertura cash (15:30)" },
-    "alternativo": { "titulo": "Alternativo · falsa ruptura", "dir": "dn", "texto": "Si el precio pierde 27.000, la ruptura de ayer habrá sido falsa: el mercado vuelve a preocuparse por la Fed (50 pb), el 10 años sobre el 5 % y Nvidia, y el precio cae a 26.765 y 26.638–26.710.", "gatillo": "Gatillo: cierre de 30 min bajo 27.000" },
-    "invalidacion": "Invalidación: cierre de 4H bajo 26.765 anula el giro alcista (→ 26.351); cierre de 4H sobre 27.524 reanuda la subida (→ 27.838)."
+    "principal": { "titulo": "Escenario principal · continuación sobre 27.400", "dir": "up", "texto": "El rebote nocturno se mantiene sobre 27.394–27.430 y el precio supera 27.524 hacia 27.810–27.838, apoyado en el rebote de los chips en Asia (Tokyo Electron, SK Hynix). La comparecencia de Huang y el ISM de servicios (16:00) son los catalizadores.", "gatillo": "Gatillo: cierre de 30 min sobre 27.540 tras la apertura cash (15:30) o retroceso a 27.394–27.430 con rechazo alcista" },
+    "alternativo": { "titulo": "Alternativo · Huang pesa de nuevo", "dir": "dn", "texto": "Si la comparecencia de Huang o un ISM fuerte (más presión de la Fed y del 10 años) vuelven a tumbar a Nvidia, el precio pierde 27.394 y regresa a 27.263–27.277 y a la zona de ruptura 27.085–27.137.", "gatillo": "Gatillo: cierre de 30 min bajo 27.394" },
+    "invalidacion": "Invalidación: cierre de 4H bajo 27.085 debilita el giro (→ 27.000 y 26.765); cierre de 4H sobre 27.838 abre 28.279."
   },
   "intermercado": [
-    { "n": "Brent", "v": "95,40", "c": "+0,64 % hoy · +≈ 5 % ayer · WTI 87,02", "dir": "up" },
-    { "n": "Bono 10A EE. UU.", "v": "≈ 5,07 %", "c": "sobre el 5 % · 30A 5,42 %", "dir": "up" },
-    { "n": "Oro", "v": "≈ 3.599", "c": "−0,17 % hoy", "dir": "dn" },
-    { "n": "USD/JPY", "v": "> 160", "c": "EUR/USD 1,0851 (mínimo de 20 meses) · DXY 104,63", "dir": "up" },
+    { "n": "Brent", "v": "≈ 95,1–95,3", "c": "≈ −0,1 % hoy · WTI ≈ 87", "dir": "dn" },
+    { "n": "Bono 10A EE. UU.", "v": "≈ 5,08 %", "c": "cerró en 5,06 % · 30A 5,42 %", "dir": "up" },
+    { "n": "Oro", "v": "≈ 3.658–3.693", "c": "plano o al alza (las fuentes difieren)", "dir": "up" },
+    { "n": "USD/JPY", "v": "≈ 160,9", "c": "máximo de 161,48 · EUR/USD 1,0817", "dir": "up" },
     { "n": "VIX", "v": "—", "c": "—", "dir": "" },
-    { "n": "Bitcoin", "v": "—", "c": "—", "dir": "" }
+    { "n": "Bitcoin", "v": "≈ 58.976", "c": "−0,2 %", "dir": "dn" }
   ],
-  "globales": "Asia mixta: el Kospi llegó a subir un 3 % y modera al +0,9 %; Nikkei +0,44 %; a la baja, Taiwán −0,7 %, Hang Seng −0,8 %, MSCI Asia-Pacífico sin Japón −0,3 % y el CSI 300 ligeramente negativo a la espera de más estímulos en China. El Kospi y Taiwán cayeron ≈ 9 % en noviembre. Europa abre a las 09:00. Dólar en máximos de 21 meses.",
+  "globales": "Asia mayoritariamente al alza, con los chips japoneses y coreanos tirando: Nikkei +1,6 % (61.571), Kospi +3,1 % (5.517), Taiwán +1,8 %, ASX +0,7 %, Sensex +0,3 %. A la baja, Hang Seng −1 % y Shanghái −0,2 %. SoftBank +9,2 %, Tokyo Electron +6,4 %, SK Hynix +4,1 % y Samsung +3,1 %. El futuro del Euro Stoxx 50 llegó a subir un 1,2 %. Europa abre a las 09:00.",
   "agenda": [
-    { "h": "14:15", "e": "Empleo privado ADP de noviembre", "imp": "medio" },
+    { "h": "14:30", "e": "Peticiones semanales de subsidio por desempleo", "imp": "medio" },
     { "h": "15:30", "e": "Apertura de Wall Street", "imp": "medio" },
+    { "h": "16:00", "e": "ISM de servicios de noviembre", "imp": "alto" },
+    { "h": "—", "e": "Huang (Nvidia) declara en público ante el Comité Bancario del Senado", "imp": "alto" },
     { "h": "22:00", "e": "Cierre de Wall Street", "imp": "bajo" },
-    { "h": "3 dic", "e": "ISM de servicios (16:00)", "imp": "medio" },
     { "h": "4 dic", "e": "Empleo de noviembre (14:30): est. +90.000, paro 4,1 %", "imp": "alto" },
-    { "h": "8–9 dic", "e": "FOMC: subida de 25 pb descontada; ≈ 12 % de probabilidad de 50 pb", "imp": "alto" },
+    { "h": "8–9 dic", "e": "FOMC: subida de 25 pb descontada (≈ 92 %)", "imp": "alto" },
     { "h": "18 dic", "e": "Último día de negociación de MNQZ26; rollover a MNQH27 unos días antes", "imp": "medio" }
   ],
-  "resultados": "Ayer tras el cierre: GitLab (≈ +22 %), NetApp (≈ +3 %), Marvell (≈ −4 %), MongoDB (≈ −4 %), Credo (≈ −6 %) y Okta (≈ −8 %). Hoy: no he encontrado resultados relevantes del Nasdaq 100 confirmados.",
+  "resultados": "Ayer tras el cierre: Salesforce, cuya previsión de ventas queda por debajo de lo esperado (Bloomberg; % fuera de hora: —). Macy's (antes de la apertura): −15,4 %. Hoy: no he encontrado resultados relevantes del Nasdaq 100 confirmados.",
   "pesados": [
-    { "t": "NVDA", "v": "— (al alza por la idea de participación pública)", "dir": "" },
+    { "t": "NVDA", "v": "−3,2 % (151,72) · −0,9 % fuera de hora", "dir": "dn" },
     { "t": "AAPL", "v": "—", "dir": "" },
     { "t": "MSFT", "v": "—", "dir": "" },
     { "t": "AMZN", "v": "—", "dir": "" },
     { "t": "META", "v": "—", "dir": "" },
-    { "t": "GOOGL", "v": "—", "dir": "" },
+    { "t": "GOOGL", "v": "— (campus de centros de datos de 17.000 M$ en Georgia)", "dir": "" },
     { "t": "TSLA", "v": "—", "dir": "" },
     { "t": "AVGO", "v": "—", "dir": "" }
   ],
-  "pesados_nota": "Mis fuentes del cierre del martes no dan las variaciones de las 7 Magníficas ni de Broadcom. No hay premarket publicado a esta hora. Chips ayer: Applied Materials, Arm e Intel, más de +2 %.",
+  "pesados_nota": "Mis fuentes del cierre del miércoles solo dan la variación de Nvidia. No hay premarket publicado a esta hora. SOX −2,6 %.",
   "analisis": {
     "swing": {
       "dir": "up",
       "marco": "Diario / 4H · días a semanas",
-      "titulo": "Alcista: comprar el retesteo de la ruptura",
-      "texto": "El cierre del martes sobre 27.137 es el primer máximo creciente en diario desde el récord: el doble suelo en 24.976–25.027 queda confirmado. El retroceso de hoy hacia 27.085–27.137 es la oportunidad clásica de comprar el retesteo de la ruptura. Riesgos: empleo el viernes, Fed (posibles 50 pb) y el 10 años sobre el 5 %. Se acerca el rollover a MNQH27.",
-      "entrada": "27.000–27.137 (retesteo que aguante en 4H)",
-      "stop": "Cierre diario bajo 26.765",
-      "objetivos": ["27.524", "27.838", "28.279"],
-      "alternativa": "Alternativa bajista: cierre diario bajo 26.765 convertiría la ruptura en falsa y devolvería el sesgo a neutral-bajista (→ 26.351)."
+      "titulo": "Alcista mientras aguante la zona de ruptura",
+      "texto": "El retroceso del miércoles respetó la zona de ruptura y el precio vuelve sobre 27.524: el giro diario sigue confirmado. Se mantienen los largos del retesteo o se compra en retrocesos a 27.263–27.430. Riesgos: Huang hoy, empleo mañana y Fed el 9 de diciembre (10 años sobre el 5 %). Se acerca el rollover a MNQH27.",
+      "entrada": "27.263–27.430 (retroceso con mínimo creciente en 4H)",
+      "stop": "Cierre diario bajo 27.000",
+      "objetivos": ["27.838", "28.279", "—"],
+      "alternativa": "Alternativa bajista: cierre diario bajo 27.000 anularía la ruptura y devolvería el precio a 26.765 y 26.638–26.710."
     },
     "intradia": {
       "dir": "up",
       "marco": "15 min / 30 min · solo hoy",
-      "titulo": "Alcista: comprar el rechazo en 27.085–27.137",
-      "texto": "Gap bajista hacia la zona de ruptura de ayer. Plan: esperar a que el precio llegue a 27.085–27.137 y muestre rechazo alcista en 15 min para comprar. No comprar si el precio atraviesa 27.000 con fuerza. Cuidado con ADP (14:15).",
-      "entrada": "27.085–27.137 (rechazo alcista en 15 min)",
-      "stop": "26.980 (bajo 27.000)",
-      "objetivos": ["27.263–27.277", "27.394–27.430", "27.524"],
-      "alternativa": "Si el precio cierra 30 min bajo 27.000, se anulan los largos: cortos tácticos hacia 26.765 y 26.638–26.710."
+      "titulo": "Alcista: comprar el retroceso a 27.394–27.430",
+      "texto": "Gap alcista moderado tras una noche volátil. Plan: no perseguir el precio; esperar un retroceso a 27.394–27.430 con rechazo alcista en 15 min. Cuidado con la volatilidad del paro semanal (14:30), el ISM (16:00) y los titulares de Huang.",
+      "entrada": "27.394–27.430 (rechazo alcista en 15 min)",
+      "stop": "27.340",
+      "objetivos": ["27.524–27.540", "27.700", "27.810–27.838"],
+      "alternativa": "Si el precio cierra 30 min bajo 27.394, se anulan los largos: cortos tácticos hacia 27.263–27.277 y 27.137."
     },
     "nota": "Análisis propio a partir de los niveles publicados (Proptraderz, Orderflowfutures) y la estructura de price action. No incluye tamaño de posición ni gestión de riesgo personal."
   },
   "aviso_horario": "",
   "fuentes": [
-    { "n": "The Library Estate (cierre del martes, datos y agenda)", "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/" },
-    { "n": "Reuters vía Investing.com (futuros, Asia, divisas, Fed y Huang)", "url": "https://www.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-5060229" },
-    { "n": "Investing.com (movimientos fuera de hora)", "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685" },
-    { "n": "Proptraderz (niveles del futuro NQ, 26–27 nov)", "url": "https://www.proptraderz.com/nq-daily-trade-plan-2026-11-26-27/" },
-    { "n": "Orderflowfutures (futuro NQ, 30 nov)", "url": "https://orderflowfutures.com/en/sessions/nq/2026-11-30" }
+    { "n": "Investing.com (cierre del miércoles, ADP y Nvidia)", "url": "https://au.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-4805755" },
+    { "n": "Investing.com (futuros y Nvidia, 3 dic)", "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959" },
+    { "n": "AP (Asia y la investigación sobre Nvidia)", "url": "https://www.news4jax.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/" },
+    { "n": "Bloomberg vía Swissinfo (Salesforce, divisas y materias primas)", "url": "https://www.swissinfo.ch/eng/asian-stocks-set-for-modest-gains,-crude-oil-rises:-markets-wrap/92478783" },
+    { "n": "IC Markets (futuros, oro, agenda y Fed)", "url": "https://www.icmarkets.com.au/blog/dow-extends-winning-streak-as-u-s-futures-retreat-3rd-december-2026-ic-markets/" },
+    { "n": "BigGo Finance (cierres y yen)", "url": "https://finance.biggo.com/news/93750ee5-1026-4876-99e5-a0858110fb67" },
+    { "n": "Proptraderz (niveles del futuro NQ)", "url": "https://www.proptraderz.com/nq-daily-trade-plan-2026-11-26-27/" }
   ]
 };
