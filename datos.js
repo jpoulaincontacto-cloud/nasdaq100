@@ -1,7 +1,7 @@
 /* Datos del panel. La tarea diaria reescribe SOLO este fichero. */
 window.PANEL = {
   "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "08:09 (Madrid)",
+  "actualizado": "08:07 (Madrid)",
   "contrato": "MNQZ26 → MNQH27",
   "contrato_nombre": "Micro E-mini Nasdaq-100 · ⚠ hoy es el día habitual de rollover: la liquidez pasa de MNQZ26 (vence el 18 dic) a MNQH27 (marzo 2027)",
   "horas": [
