@@ -1,7 +1,7 @@
 /* Datos del panel. La tarea diaria reescribe SOLO este fichero. */
 window.PANEL = {
   "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "08:09 (Madrid)",
+  "actualizado": "08:07 (Madrid)",
   "contrato": "MNQH27",
   "contrato_nombre": "Micro E-mini Nasdaq-100 · marzo 2027 (MNQZ26 vence mañana, viernes 18 dic)",
   "horas": [
