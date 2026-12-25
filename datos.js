@@ -1,13 +1,12 @@
 /* Datos del panel. La tarea diaria reescribe SOLO este fichero. */
 window.PANEL = {
-  "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "08:08 (Madrid)",
+  "fecha": "Viernes 25 de diciembre de 2026",
+  "actualizado": "08:07 (Madrid)",
   "contrato": "MNQH27",
   "contrato_nombre": "Micro E-mini Nasdaq-100 · marzo 2027",
   "horas": [
-    { "n": "Peticiones de subsidio", "v": "14:30" },
-    { "n": "Apertura cash", "v": "15:30" },
-    { "n": "Cierre anticipado", "v": "19:00" }
+    { "n": "Mercado", "v": "Cerrado (Navidad)" },
+    { "n": "Reapertura", "v": "Lunes 28 dic" }
   ],
   "precio": {
     "premarket": "≈ 28.156,5",
@@ -129,7 +128,7 @@ window.PANEL = {
     },
     "nota": "Análisis propio a partir de niveles redondos, niveles de Proptraderz del contrato de diciembre (orientativos) y la estructura de price action. No incluye tamaño de posición ni gestión de riesgo personal."
   },
-  "aviso_horario": "Hoy, Nochebuena: Wall Street cierra antes, a las 13:00 ET (19:00 Madrid). Mañana, viernes 25, Navidad: mercado cerrado. Reapertura normal el lunes 28.",
+  "aviso_horario": "🎄 Hoy, viernes 25 de diciembre, Navidad: Wall Street y los futuros de CME están cerrados. No hay sesión ni datos. Reapertura normal el lunes 28 de diciembre. Los datos del panel son los del jueves 24 (sesión reducida).",
   "fuentes": [
     { "n": "Vista Global (cierre del miércoles, PCE, PIB, pesados, VIX)", "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/" },
     { "n": "Saxo (Nasdaq 100, PCE, tregua EE. UU.–China, Asia, bonos, divisas)", "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-24-december-2026-24122026" },
