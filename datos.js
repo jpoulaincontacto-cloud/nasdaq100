@@ -128,7 +128,7 @@ window.PANEL = {
     },
     "nota": "Análisis propio a partir de niveles redondos, niveles de Proptraderz del contrato de diciembre (orientativos) y la estructura de price action. No incluye tamaño de posición ni gestión de riesgo personal."
   },
-  "aviso_horario": "🎄 Hoy, viernes 25 de diciembre, Navidad: Wall Street y los futuros de CME están cerrados. No hay sesión ni datos. Reapertura normal el lunes 28 de diciembre. Los datos del panel son los del jueves 24 (sesión reducida).",
+  "aviso_horario": "🎄 Hoy, viernes 25 de diciembre, Navidad: Wall Street y los futuros de CME están cerrados. No hay sesión ni datos. Reapertura normal el lunes 28 de diciembre. El resto del panel es el del jueves 24 por la mañana, antes de la sesión reducida.",
   "fuentes": [
     { "n": "Vista Global (cierre del miércoles, PCE, PIB, pesados, VIX)", "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/" },
     { "n": "Saxo (Nasdaq 100, PCE, tregua EE. UU.–China, Asia, bonos, divisas)", "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-24-december-2026-24122026" },
