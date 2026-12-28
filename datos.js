@@ -1,117 +1,117 @@
 /* Datos del panel. La tarea diaria reescribe SOLO este fichero. */
 window.PANEL = {
-  "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "08:07 (Madrid)",
+  "fecha": "Lunes 28 de diciembre de 2026",
+  "actualizado": "08:08 (Madrid)",
   "contrato": "MNQH27",
   "contrato_nombre": "Micro E-mini Nasdaq-100 · marzo 2027",
   "horas": [
-    { "n": "Mercado", "v": "Cerrado (Navidad)" },
-    { "n": "Reapertura", "v": "Lunes 28 dic" }
+    { "n": "Apertura cash", "v": "15:30" },
+    { "n": "Cierre", "v": "22:00" },
+    { "n": "Actas FOMC (miércoles)", "v": "20:00" }
   ],
   "precio": {
-    "premarket": "≈ 28.156,5",
-    "cambio": "≈ +15 · +0,05 %",
-    "dir": "",
-    "cierre_ayer": "≈ 28.141 (miércoles, futuro de marzo, estimado)",
-    "gap": "≈ +15 pts (plano)",
-    "gap_mnq": "≈ +30 $ por contrato MNQ"
+    "premarket": "≈ 28.076,25",
+    "cambio": "≈ −196 · −0,7 %",
+    "dir": "dn",
+    "cierre_ayer": "≈ 28.272 (jueves 24, futuro de marzo, estimado)",
+    "gap": "≈ −196 pts (bajista)",
+    "gap_mnq": "≈ −392 $ por contrato MNQ"
   },
   "sesgo": {
-    "dir": "up",
-    "titulo": "Alcista: rally de fin de año pese al PCE caliente",
+    "dir": "",
+    "titulo": "Neutral: la ley de chips frena el rally de fin de año",
     "confianza": 2,
-    "texto": "Ayer el mercado ignoró un PCE caliente. El subyacente interanual subió al 3,4 % (máximo en 3 años) y el general al 3,8 %, por encima del 3,7 % esperado. Aun así: Nasdaq +1,14 % (25.028,96), Nasdaq 100 +1,2 %, S&P 500 +0,82 % (7.378,44, mejor cierre desde el 3 de diciembre) y Dow +0,65 %, por encima de 50.000 (50.106). Nvidia subió un 4,4 % y Broadcom un 2,8 %, y Anthropic rebotó un 11 %. El petróleo cayó un 3,6 % y el VIX se hundió a 15,73. EE. UU. y China prorrogan su tregua comercial 6 meses, hasta julio de 2027. El futuro del NQ de marzo cotiza ≈ 28.156 (+0,05 %), sobre el soporte de 28.000 y bajo la resistencia de 28.279. Hoy hay sesión reducida por Nochebuena (cierre a las 19:00 Madrid) y mañana el mercado está cerrado. Riesgo: el 10 años sigue en el 5,03 % y la Fed apunta a otra subida en enero.",
-    "condicion": "Alcista sobre 28.000. Pérdida de 28.000 → 27.800. Superar 28.279 → 28.500."
+    "texto": "El jueves 24 (sesión reducida) el mercado siguió al alza: S&P 500 +0,71 % (7.430,93), Nasdaq +0,63 % (25.187,15), Dow +0,86 % (50.539,15) y Russell +0,47 %; segunda semana seguida al alza (SPY ≈ +1,8 %). El VIX bajó a 14,82. Pero los chips cayeron (SOX −0,9 %) porque Trump dejará que se convierta en ley la restricción de venta de los chips de IA más avanzados a China; las fuentes difieren sobre si la firmará. China amenaza con «contramedidas firmes», quizá limitando las tierras raras. Tras el puente de Navidad, el futuro del NQ de marzo cae un 0,7 % (≈ 28.076), de vuelta a la zona de 28.000. La estructura diaria sigue alcista mientras aguante 27.800–28.000. Semana de fin de año, de poco volumen: el miércoles salen las actas de la Fed y el viernes 1 el mercado está cerrado.",
+    "condicion": "Alcista sobre 27.800–28.000. Pérdida de 27.800 → 27.500. Recuperar 28.279 → 28.500."
   },
   "ayer": {
-    "titulo": "Qué pasó ayer · miércoles 23 dic",
-    "etiqueta": "Nasdaq +1,14 %",
+    "titulo": "Qué pasó el jueves 24 dic (sesión reducida)",
+    "etiqueta": "Nasdaq +0,63 %",
     "dir": "up",
-    "resumen": "Rebote de fin de año. Cierres:\n• Nasdaq: +1,14 % (25.028,96).\n• Nasdaq 100: +1,2 %.\n• S&P 500: +0,82 % (7.378,44), mejor cierre desde el 3 de diciembre.\n• Dow: +0,65 % (50.106,46), sobre 50.000.\n• Russell 2000: +0,45 % (2.688,78).\nPCE de noviembre: general 3,8 % interanual (esperado 3,7 %); subyacente 3,4 % interanual, máximo en 3 años (mensual +0,2 % según Saxo, +0,3 % según Vista Global). PIB final del 3T: 4,3 % (en línea). Nvidia +4,4 %, Broadcom +2,8 %, Anthropic +11 % (152,91 $), Super Micro +5,5 %. El VIX bajó a 15,73 (−9,3 %), el WTI cayó un 3,6 % (81,3 $), el oro subió un 0,8 % y el bitcoin cayó un 2,3 %. El 10 años terminó en el 5,03 %.",
+    "resumen": "Sesión reducida de Nochebuena, al alza. Cierres:\n• S&P 500: +0,71 % (7.430,93).\n• Nasdaq: +0,63 % (25.187,15).\n• Dow: +0,86 % (50.539,15).\n• Russell 2000: +0,47 % (2.701,40).\n• Nasdaq 100: —.\nSOX −0,9 % por la ley de chips. SPY ≈ +1,8 % en la semana (segunda semana al alza). Las tierras raras se dispararon en la semana (USA Rare Earth ≈ +20 %, MP Materials ≈ +18 %) por la amenaza china. XPLR Infrastructure +96 % (compra por Ares) y Commerce.com +28 %. El VIX cerró en 14,82 y el 10 años en el 5,03 %. El viernes 25, mercado cerrado. Futuro NQ: cierre ≈ 28.272 (estimado).",
     "indices": [
-      { "n": "Nasdaq", "v": "+1,14 %", "dir": "up" },
-      { "n": "Nasdaq 100", "v": "+1,2 %", "dir": "up" },
-      { "n": "S&P 500", "v": "+0,82 %", "dir": "up" },
-      { "n": "Dow", "v": "+0,65 %", "dir": "up" }
+      { "n": "Nasdaq", "v": "+0,63 %", "dir": "up" },
+      { "n": "S&P 500", "v": "+0,71 %", "dir": "up" },
+      { "n": "Dow", "v": "+0,86 %", "dir": "up" },
+      { "n": "SOX", "v": "−0,9 %", "dir": "dn" }
     ]
   },
   "noticias": [
-    { "t": "PCE caliente: el subyacente sube al 3,4 % interanual (máximo en 3 años) y el general al 3,8 % (esperado 3,7 %); el mercado lo ignora", "v": "PCE 3,4 %", "dir": "dn" },
-    { "t": "El Dow supera los 50.000 y el S&P 500 marca su mejor cierre desde el 3 de diciembre", "v": "Dow 50.106", "dir": "up" },
-    { "t": "EE. UU. y China prorrogan su tregua comercial seis meses, hasta julio de 2027", "v": "tregua", "dir": "up" },
-    { "t": "Nvidia sube un 4,4 % pese a la rebaja de rating de S&P; Anthropic rebota un 11 %", "v": "NVDA +4,4 %", "dir": "up" },
-    { "t": "El petróleo cae un 3,6 % (WTI 81,3 $) y el VIX se hunde a 15,73", "v": "VIX 15,7", "dir": "up" },
-    { "t": "Hoy: sesión reducida por Nochebuena (cierre a las 13:00 ET / 19:00 Madrid); mañana, Navidad, mercado cerrado", "v": "festivo", "dir": "" }
+    { "t": "Trump dejará que la ley que prohíbe vender los chips de IA más avanzados a China se convierta en ley (las fuentes difieren sobre si la firmará); China promete «contramedidas firmes»", "v": "chips", "dir": "dn" },
+    { "t": "China podría limitar las exportaciones de tierras raras; las mineras de EE. UU. se disparan (USA Rare Earth ≈ +20 %, MP ≈ +18 % en la semana)", "v": "tierras raras", "dir": "dn" },
+    { "t": "EE. UU. y China prorrogan la tregua comercial hasta el 10 de julio de 2027 (la nota china vigente solo llega al 10 de enero)", "v": "tregua", "dir": "up" },
+    { "t": "Semana de fin de año: actas de la Fed el miércoles 30 y mercado cerrado el viernes 1 de enero", "v": "agenda", "dir": "" },
+    { "t": "El S&P 500 encadena su segunda semana al alza y el VIX baja a 14,82", "v": "VIX 14,8", "dir": "up" },
+    { "t": "Futuros a la baja tras el puente: Nasdaq 100 −0,7 %, S&P −0,4 %, Dow −0,2 %", "v": "NQ −0,7 %", "dir": "dn" }
   ],
-  "noticias_nota": "Futuro del Nasdaq 100: Goodreturns da ≈ 28.156,5 (+15,25 puntos, +0,05 %), sin hora indicada. El cierre del miércoles está calculado a partir de esa cotización. El PCE subyacente mensual difiere según la fuente (+0,2 % en Saxo y +0,3 % en Vista Global).",
+  "noticias_nota": "Futuro del Nasdaq 100: Goodreturns da ≈ 28.076,25 (−196 puntos, −0,7 %), sin hora exacta; ChainCatcher habla de una apertura del −0,25 %. El cierre del jueves 24 es una estimación. No he encontrado datos de Asia con cifras para hoy.",
   "estructura": {
-    "h4": "Alcista. El retroceso del martes encontró soporte y el miércoles el precio volvió sobre 28.000; el contrato de marzo cotiza ≈ 28.156. Siguen los mínimos crecientes desde el giro de la semana del 14. Resistencia en 28.279 y después 28.500; soporte en 28.000 y 27.800–27.838.",
-    "h1": "Lateral estrecho (+0,05 %) en la víspera de Navidad, entre 28.000 y 28.279. Sesión reducida: poco volumen. Máx./mín. nocturnos: —."
+    "h4": "Alcista con pausa. Tras el giro de mediados de diciembre, el contrato de marzo marcó máximos cerca de 28.272 el jueves 24 (estimado). El gap bajista de hoy (−0,7 %) lo devuelve a la zona de 28.000, que ya actuó de soporte la semana pasada. Si aguanta, siguen los mínimos crecientes; si se pierde 27.800, el retroceso apuntaría a 27.500.",
+    "h1": "Bajista de corto plazo por el gap de reapertura. Soporte inmediato en 28.000 y 27.800–27.838; resistencia en 28.279 (máximo del jueves) y 28.500. Máx./mín. nocturnos: —."
   },
   "fuerza": [
-    { "n": "Anthropic (mié.)", "v": "+10,92 %", "pct": 100, "dir": "up" },
-    { "n": "Super Micro (mié.)", "v": "+5,5 %", "pct": 50, "dir": "up" },
-    { "n": "Nvidia (mié.)", "v": "+4,4 %", "pct": 40, "dir": "up" },
-    { "n": "Broadcom (mié.)", "v": "+2,8 %", "pct": 26, "dir": "up" },
-    { "n": "Kospi (hoy, apertura)", "v": "+1,3 %", "pct": 12, "dir": "up" },
-    { "n": "Nasdaq 100 (mié.)", "v": "+1,2 %", "pct": 11, "dir": "up" },
-    { "n": "ASX (hoy)", "v": "+0,6 %", "pct": 6, "dir": "up" },
-    { "n": "Futuro NQ (noche)", "v": "+0,05 %", "pct": 1, "dir": "" },
-    { "n": "Bitcoin (mié.)", "v": "−2,27 %", "pct": 21, "dir": "dn" },
-    { "n": "WTI (mié.)", "v": "−3,6 %", "pct": 33, "dir": "dn" },
-    { "n": "VIX (mié.)", "v": "−9,34 %", "pct": 86, "dir": "dn" }
+    { "n": "XPLR Infrastructure (jue.)", "v": "+95,6 %", "pct": 100, "dir": "up" },
+    { "n": "Commerce.com (jue.)", "v": "+28 %", "pct": 100, "dir": "up" },
+    { "n": "USA Rare Earth (semana)", "v": "+19,7 %", "pct": 100, "dir": "up" },
+    { "n": "MP Materials (semana)", "v": "+18,4 %", "pct": 92, "dir": "up" },
+    { "n": "Dow (jue.)", "v": "+0,86 %", "pct": 4, "dir": "up" },
+    { "n": "Nasdaq (jue.)", "v": "+0,63 %", "pct": 3, "dir": "up" },
+    { "n": "Futuro Dow (hoy)", "v": "−0,2 %", "pct": 1, "dir": "dn" },
+    { "n": "Futuro S&P (hoy)", "v": "−0,4 %", "pct": 2, "dir": "dn" },
+    { "n": "Futuro NQ (hoy)", "v": "−0,7 %", "pct": 4, "dir": "dn" },
+    { "n": "SOX (jue.)", "v": "−0,9 %", "pct": 5, "dir": "dn" },
+    { "n": "WhiteFiber (jue.)", "v": "−11,2 %", "pct": 56, "dir": "dn" }
   ],
-  "fuerza_nota": "Miércoles: Vista Global, Saxo y Goodreturns. Asia: Saxo, sesión reducida en curso.",
+  "fuerza_nota": "Jueves y semana: StockTitan y Portfolio Terminal. Futuros: Goodreturns. Asia: sin cifras en mis fuentes.",
   "niveles": [
     { "n": "Resistencia 2 · nivel redondo", "v": "28.500", "tipo": "r" },
-    { "n": "Resistencia 1 · extensión Proptraderz (contrato de dic.)", "v": "28.279", "tipo": "r" },
-    { "n": "Precio premarket", "v": "≈ 28.156,5", "tipo": "precio" },
-    { "n": "Cierre del miércoles (estimado)", "v": "≈ 28.141", "tipo": "ref" },
+    { "n": "Resistencia 1 · máx. del jueves 24 (aprox.) / extensión Proptraderz", "v": "28.272–28.279", "tipo": "r" },
+    { "n": "Precio premarket", "v": "≈ 28.076", "tipo": "precio" },
     { "n": "Soporte 1 · nivel redondo", "v": "28.000", "tipo": "s" },
     { "n": "Soporte 2 · máx. decreciente previo (contrato de dic.)", "v": "27.810–27.838", "tipo": "s" },
     { "n": "Soporte 3 · nivel redondo", "v": "27.500", "tipo": "s" }
   ],
-  "niveles_nota": "No he encontrado niveles publicados del contrato de marzo (MNQH27). 28.000, 28.500 y 27.500 son niveles redondos; 28.279 y 27.810–27.838 son niveles orientativos de Proptraderz del contrato de diciembre. RSI: —.",
+  "niveles_nota": "No he encontrado niveles publicados del contrato de marzo (MNQH27). 28.000, 28.500 y 27.500 son niveles redondos; 28.279 y 27.810–27.838 son niveles orientativos de Proptraderz (contrato de diciembre). 28.272 es el cierre estimado del jueves. RSI: —.",
   "escenarios": {
-    "principal": { "titulo": "Escenario principal · rango estrecho de Nochebuena", "dir": "up", "texto": "Sesión corta y con poco volumen: el precio se mueve entre 28.000 y 28.279 con sesgo ligeramente alcista (rally de Santa Claus, tregua con China).", "gatillo": "Gatillo: cierre de 30 min sobre 28.279 para extender hacia 28.400–28.500" },
-    "alternativo": { "titulo": "Alternativo · recogida de beneficios antes del puente", "dir": "dn", "texto": "Algunos cierran posiciones antes de dos días sin mercado: el precio pierde 28.000 y retrocede a 27.800–27.838.", "gatillo": "Gatillo: cierre de 30 min bajo 28.000" },
-    "invalidacion": "Invalidación: cierre de 4H bajo 27.500 pondría en duda el giro alcista; cierre diario sobre 28.500 abre continuación."
+    "principal": { "titulo": "Escenario principal · defensa de 28.000 y rango de fin de año", "dir": "up", "texto": "El gap se compra en la zona de 28.000 y el precio vuelve a moverse entre 28.000 y 28.279 en una semana de poco volumen, con el rally de Santa Claus de fondo.", "gatillo": "Gatillo: rechazo alcista en 27.800–28.000 con cierre de 30 min por encima tras la apertura (15:30)" },
+    "alternativo": { "titulo": "Alternativo · escalada de la guerra de chips", "dir": "dn", "texto": "Si China anuncia restricciones a las tierras raras o represalias contra empresas de EE. UU., los chips arrastran al índice: el precio pierde 27.800 y cae a 27.500.", "gatillo": "Gatillo: cierre de 30 min bajo 27.800" },
+    "invalidacion": "Invalidación: cierre de 4H bajo 27.500 pondría en duda el giro alcista (→ 27.000); cierre diario sobre 28.500 abre continuación."
   },
   "intermercado": [
-    { "n": "Brent", "v": "≈ 90,65", "c": "−3,46 % ayer · WTI ≈ 81,3", "dir": "dn" },
-    { "n": "Bono 10A EE. UU.", "v": "≈ 5,02–5,03 %", "c": "30A 5,42 %", "dir": "" },
-    { "n": "Oro", "v": "≈ 3.620–3.638", "c": "+0,7 / +0,85 % ayer", "dir": "up" },
-    { "n": "USD/JPY", "v": "≈ 161,7", "c": "DXY +0,23 % · EUR/USD −0,22 %", "dir": "up" },
-    { "n": "VIX", "v": "15,73", "c": "−9,34 % ayer", "dir": "dn" },
-    { "n": "Bitcoin", "v": "≈ 46.893", "c": "−2,27 % ayer", "dir": "dn" }
+    { "n": "Petróleo (USO)", "v": "136,02 $", "c": "−1,05 % el jueves (fondo, no futuro)", "dir": "dn" },
+    { "n": "Bono 10A EE. UU.", "v": "≈ 5,03 %", "c": "sin cambios el jueves", "dir": "" },
+    { "n": "Oro (GLD)", "v": "332,44 $", "c": "+0,34 % el jueves (fondo, no contado)", "dir": "up" },
+    { "n": "USD/JPY", "v": "—", "c": "—", "dir": "" },
+    { "n": "VIX", "v": "14,82", "c": "−0,86 el jueves", "dir": "dn" },
+    { "n": "Bitcoin", "v": "≈ 49.090 (jueves)", "c": "≈ +4 % el jueves por la mañana", "dir": "up" }
   ],
-  "globales": "Asia al alza en una jornada corta de Nochebuena: MSCI Asia-Pacífico +0,5 %, Kospi +1,3 % en la apertura (5.293), ASX +0,6 % (9.020; sesión reducida). Ayer, Hang Seng +1,6 %, Nikkei −1,3 % y Taiwán −3,6 %. Muchas bolsas europeas cierran pronto o no abren hoy.",
+  "globales": "Asia, apagada: la tecnología asiática pesa por la incertidumbre sobre los controles de exportación de chips a China (Goodreturns, sin cifras). No he encontrado los cierres de hoy de Nikkei, Kospi ni Hang Seng. Europa reabre a las 09:00 tras el puente.",
   "agenda": [
-    { "h": "14:30", "e": "Peticiones semanales de subsidio por desempleo", "imp": "medio" },
-    { "h": "15:30", "e": "Apertura de Wall Street (sesión reducida)", "imp": "medio" },
-    { "h": "19:00", "e": "Cierre anticipado de NYSE y Nasdaq (13:00 ET); futuros: hora no confirmada en mis fuentes", "imp": "alto" },
-    { "h": "25 dic", "e": "Navidad: mercado cerrado", "imp": "alto" },
-    { "h": "28 dic", "e": "Reapertura normal", "imp": "bajo" }
+    { "h": "15:30", "e": "Apertura de Wall Street", "imp": "medio" },
+    { "h": "30 dic", "e": "Actas del FOMC (20:00 Madrid, hora habitual)", "imp": "alto" },
+    { "h": "31 dic", "e": "Último día del año (Nochevieja); el mercado de bonos suele cerrar antes", "imp": "medio" },
+    { "h": "1 ene", "e": "Año Nuevo: mercado cerrado", "imp": "medio" },
+    { "h": "Semana", "e": "Resto de datos macro de EE. UU.: — (no confirmados en mis fuentes)", "imp": "bajo" }
   ],
-  "resultados": "Hoy: no hay resultados relevantes del Nasdaq 100.",
+  "resultados": "Esta semana: no hay resultados relevantes del Nasdaq 100.",
   "pesados": [
-    { "t": "NVDA", "v": "+4,4 %", "dir": "up" },
+    { "t": "NVDA", "v": "≈ +0,7 % (jueves, a mediodía) · −0,7 % fuera de hora", "dir": "" },
     { "t": "AAPL", "v": "—", "dir": "" },
     { "t": "MSFT", "v": "—", "dir": "" },
     { "t": "AMZN", "v": "—", "dir": "" },
     { "t": "META", "v": "—", "dir": "" },
-    { "t": "GOOGL", "v": "≈ −0,2 % (289,42; dato contradictorio en la fuente)", "dir": "dn" },
-    { "t": "TSLA", "v": "+0,47 % (394,02)", "dir": "up" },
-    { "t": "AVGO", "v": "+2,8 %", "dir": "up" }
+    { "t": "GOOGL", "v": "—", "dir": "" },
+    { "t": "TSLA", "v": "—", "dir": "" },
+    { "t": "AVGO", "v": "—", "dir": "" }
   ],
-  "pesados_nota": "Miércoles: Saxo, Goodreturns y Vista Global (Vista da Nvidia ≈ +3 % y Broadcom ≈ +2 %; uso la cifra de Saxo y Goodreturns). Sin datos de Apple, Microsoft, Amazon ni Meta. Premarket: —.",
+  "pesados_nota": "Mis fuentes del jueves 24 solo dan Nvidia (a mediodía y fuera de hora). Premarket: —.",
   "analisis": {
     "swing": {
       "dir": "up",
       "marco": "Diario / 4H · días a semanas",
-      "titulo": "Alcista: mantener largos sobre 27.800",
-      "texto": "El retroceso del martes se compró y el precio vuelve sobre 28.000, con mínimos crecientes. Si llevas largos desde 27.800–28.000, mantén el stop bajo 27.500 (cierre de 4H). Ojo: mañana no hay mercado y el fin de semana es largo; valora reducir tamaño antes del cierre de hoy. Objetivo de fin de año: 28.279–28.500.",
-      "entrada": "27.800–28.000 en retrocesos (giro alcista en 4H)",
+      "titulo": "Alcista: comprar en 27.800–28.000 si aguanta",
+      "texto": "El gap bajista de la reapertura devuelve el precio al soporte de 28.000, donde ya compramos la semana pasada. Mientras no haya un cierre de 4H bajo 27.500, la estructura de mínimos crecientes sigue en pie. Riesgo principal: una escalada de la guerra de chips con China (tierras raras). Semana de poco volumen: tamaño prudente.",
+      "entrada": "27.800–28.000 (giro alcista en 4H)",
       "stop": "Cierre de 4H bajo 27.500",
       "objetivos": ["28.279", "28.500", "—"],
       "alternativa": "Alternativa bajista: cierre diario bajo 27.500 → corrección hacia 27.000."
@@ -119,20 +119,21 @@ window.PANEL = {
     "intradia": {
       "dir": "up",
       "marco": "15 min / 30 min · solo hoy",
-      "titulo": "Sesión corta: solo comprar 28.000 con rechazo, o no operar",
-      "texto": "Sesión reducida (cierre a las 19:00) y volumen mínimo. Plan: comprar solo si el precio retrocede a 28.000 con rechazo alcista en 15 min. Cerrar todo antes de las 18:45: no hay mercado mañana. Si no hay setup claro, no operar.",
-      "entrada": "28.000 (rechazo alcista en 15 min)",
-      "stop": "27.930",
-      "objetivos": ["28.156", "28.279", "—"],
-      "alternativa": "Si el precio cierra 30 min bajo 28.000, cortos tácticos hacia 27.838, también cerrados antes de las 18:45."
+      "titulo": "Comprar el rechazo en 27.800–28.000",
+      "texto": "Gap bajista de ≈ −0,7 % tras tres días cerrados. Plan: esperar a la apertura cash (15:30) y comprar si el precio rechaza 28.000 (o 27.800–27.838) al alza en 15 min. Ojo a cualquier titular de China sobre tierras raras.",
+      "entrada": "28.000 o 27.800–27.838 (rechazo alcista en 15 min)",
+      "stop": "27.930 (o 27.740)",
+      "objetivos": ["28.150", "28.272", "28.400"],
+      "alternativa": "Si el precio cierra 30 min bajo 27.800, cortos tácticos hacia 27.650 y 27.500."
     },
     "nota": "Análisis propio a partir de niveles redondos, niveles de Proptraderz del contrato de diciembre (orientativos) y la estructura de price action. No incluye tamaño de posición ni gestión de riesgo personal."
   },
-  "aviso_horario": "🎄 Hoy, viernes 25 de diciembre, Navidad: Wall Street y los futuros de CME están cerrados. No hay sesión ni datos. Reapertura normal el lunes 28 de diciembre. El resto del panel es el del jueves 24 por la mañana, antes de la sesión reducida.",
+  "aviso_horario": "Semana de fin de año: el jueves 31 de diciembre la bolsa abre en horario normal (el mercado de bonos suele cerrar antes) y el viernes 1 de enero, Año Nuevo, está cerrada.",
   "fuentes": [
-    { "n": "Vista Global (cierre del miércoles, PCE, PIB, pesados, VIX)", "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/" },
-    { "n": "Saxo (Nasdaq 100, PCE, tregua EE. UU.–China, Asia, bonos, divisas)", "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-24-december-2026-24122026" },
-    { "n": "Goodreturns (futuros y horario de Nochebuena)", "url": "https://www.goodreturns.in/news/us-stock-markets-early-close-timings-on-christmas-eve-us-stock-futures-rise-dow-jones-nasdaq-sp500-1556233.html" },
+    { "n": "Portfolio Terminal (cierre del jueves 24, VIX, bonos)", "url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026" },
+    { "n": "StockTitan (sesión del 24, ley de chips, movimientos, bitcoin)", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026" },
+    { "n": "Goodreturns (futuros del 28 dic, chips, agenda)", "url": "https://www.goodreturns.in/news/us-stock-market-weekly-outlook-dec-28-jan-1-dow-jones-nasdaq-sp-500-futures-fall-chips-wall-street-1556697.html" },
+    { "n": "ChainCatcher (apertura de los futuros)", "url": "https://www.chaincatcher.com/en/article/2315754" },
     { "n": "Proptraderz (niveles del futuro NQ, contrato de dic.)", "url": "https://www.proptraderz.com/nq-daily-trade-plan-2026-11-26-27/" }
   ]
 };
