@@ -1,137 +1,141 @@
 /* Datos del panel. La tarea diaria reescribe SOLO este fichero. */
 window.PANEL = {
-  "fecha": "Miércoles 30 de diciembre de 2026",
-  "actualizado": "08:08 (Madrid)",
+  "fecha": "Jueves 31 de diciembre de 2026",
+  "actualizado": "08:09 (Madrid)",
   "contrato": "MNQH27",
   "contrato_nombre": "Micro E-mini Nasdaq-100 · marzo 2027",
   "horas": [
+    { "n": "Paro semanal", "v": "14:30" },
     { "n": "Apertura cash", "v": "15:30" },
-    { "n": "Actas FOMC", "v": "20:00" },
-    { "n": "Cierre", "v": "22:00" }
+    { "n": "Cierre bonos", "v": "20:00" },
+    { "n": "Cierre cash", "v": "22:00" }
   ],
   "precio": {
-    "premarket": "≈ 28.078,75 (07:53 Madrid)",
-    "cambio": "≈ +59 · +0,21 %",
-    "dir": "up",
-    "cierre_ayer": "≈ 28.020 (martes, futuro de marzo, estimado)",
-    "gap": "≈ +59 pts (plano)",
-    "gap_mnq": "≈ +118 $ por contrato MNQ"
+    "premarket": "— (sin cotización nocturna en mis fuentes)",
+    "cambio": "—",
+    "dir": "",
+    "cierre_ayer": "≈ 27.790 (miércoles, estimado: ≈ 28.020 −0,83 %)",
+    "gap": "—",
+    "gap_mnq": "—"
   },
   "sesgo": {
-    "dir": "",
-    "titulo": "Neutral: segundo día de recogida en las tecnológicas, el precio en 28.000",
+    "dir": "dn",
+    "titulo": "Neutral-bajista: actas duras y tercer día de caídas en el último día del año",
     "confianza": 2,
-    "texto": "Ayer, segunda sesión de caídas, de nuevo lideradas por las tecnológicas: Nasdaq −0,61 % (24.936,33), S&P 500 −0,34 % (7.393,40) y Dow −0,05 % (50.455,94). Bajaron Alphabet (≈ −1,5 %), Nvidia (−1,2 %; ≈ −25 % en el año), Micron (−4,5 %), AMD (−1,5 %), Broadcom (> −1,5 %) y Anthropic (−2,5 %). EE. UU. volvió a atacar Cuba (un astillero naval). El 10 años llegó al 5,10 % (máximo en casi 4 semanas) y cerró en el 5,06–5,07 %; el mercado descuenta dos subidas de 25 pb, en enero y marzo. Esta madrugada el futuro del NQ de marzo sube un 0,21 % (≈ 28.079) y defiende la zona de 28.000. Hoy a las 20:00 salen las actas de la Fed: la clave es si apuntan a más subidas.",
-    "condicion": "Neutral-alcista sobre 27.800–28.000. Pérdida de 27.800 → 27.500. Recuperar 28.279 → 28.500."
+    "texto": "Ayer, tercera sesión seguida a la baja tras unas actas de la Fed duras: Nasdaq −0,83 % (24.729,82), S&P 500 −0,84 % (7.331,44), Dow −0,98 % (49.962,51, de nuevo bajo 50.000) y Russell −1,5 %. Según las actas, casi todos los miembros esperan más subidas en 2027, un par vieron posibles movimientos de más de 25 pb y dos votantes habrían apoyado 50 pb en diciembre. La probabilidad de una subida en enero llega al 85 %. Bajaron Nvidia (−2,5 %; ≈ −27 % en el año), META (−2,3 %), Alphabet (−1,2 %), Broadcom (−1,1 %) y Apple (−1 %). La ciberseguridad subió (Okta +4,8 %, CrowdStrike +3,4 %). El VIX sube a 16,82 y el dólar marca máximos de 22 meses (107,02). Con la caída, el contrato de marzo habría perdido el soporte de 28.000 y estaría probando 27.800 (≈ 27.790, estimado). Mañana entra en vigor la restricción de exportación de chips a China. Hoy es la última sesión del año, en horario normal; mañana, mercado cerrado.",
+    "condicion": "Neutral-bajista bajo 28.000. Pérdida de 27.800 → 27.500 y 27.000. Recuperar 28.000 con cierre de 4H devolvería el sesgo alcista."
   },
   "ayer": {
-    "titulo": "Qué pasó ayer · martes 29 dic",
-    "etiqueta": "Nasdaq −0,61 %",
+    "titulo": "Qué pasó ayer · miércoles 30 dic",
+    "etiqueta": "Nasdaq −0,83 %",
     "dir": "dn",
-    "resumen": "Segundo día de recogida de beneficios en la tecnología. Cierres:\n• Nasdaq: −0,61 % (24.936,33).\n• S&P 500: −0,34 % (7.393,40).\n• Dow: −0,05 % (50.455,94).\n• Nasdaq 100 y Russell 2000: —.\nEl 58 % de los valores del S&P 500 bajó. Alphabet ≈ −1,5 %, Netflix −2,4 %, Nvidia −1,2 %, Micron −4,5 %, Intel y AMD −1,5 / −1,6 %, Astera Labs −5,3 %, Anthropic −2,5 %. Al alza, Moderna +6,9 % (la mejor del S&P 500) y Okta +5 %. Las aerolíneas y cruceros cayeron tras el nuevo ataque de EE. UU. a Cuba. El Brent cayó un 0,9 % (89,37 $). El 10 años llegó al 5,10 % y cerró en el 5,06 %. Futuro NQ: cierre ≈ 28.020 (estimado).",
+    "resumen": "Tercer día de caídas, acentuado por las actas de la Fed. Cierres:\n• Nasdaq: −0,83 % (24.729,82).\n• S&P 500: −0,84 % (7.331,44); ≈ +7,1 % en el año.\n• Dow: −0,98 % (49.962,51).\n• Russell 2000: −1,5 % (2.645,17).\n• Nasdaq 100: —.\nActas: casi todos esperan más subidas en 2027, un par ven posibles movimientos de más de 25 pb y la inflación «estancada». Nvidia −2,5 %, META −2,3 % (tercera caída seguida), Alphabet −1,2 %, Broadcom −1,1 %, Apple −1 %, Micron −2 %. Al alza: Okta +4,8 %, CrowdStrike +3,4 %, Palo Alto +3 %, Rubrik +10,2 %. VIX 16,82 (+8,2 %), 10 años 5,06 %, 30 años 5,47 %, DXY 107,02. Brent −2,6 % (87,03 $), WTI −3,3 % (76,36 $), oro −0,6 % (3.522 $), bitcoin ≈ 48.900 $. Futuro NQ: cierre ≈ 27.790 (estimado).",
     "indices": [
-      { "n": "Nasdaq", "v": "−0,61 %", "dir": "dn" },
-      { "n": "S&P 500", "v": "−0,34 %", "dir": "dn" },
-      { "n": "Dow", "v": "−0,05 %", "dir": "dn" },
-      { "n": "Nvidia", "v": "−1,2 %", "dir": "dn" }
+      { "n": "Nasdaq", "v": "−0,83 %", "dir": "dn" },
+      { "n": "S&P 500", "v": "−0,84 %", "dir": "dn" },
+      { "n": "Dow", "v": "−0,98 %", "dir": "dn" },
+      { "n": "Russell 2000", "v": "−1,5 %", "dir": "dn" }
     ]
   },
   "noticias": [
-    { "t": "Hoy a las 20:00, actas de la reunión de diciembre de la Fed (subió tipos y apuntó a más subidas)", "v": "Fed", "dir": "" },
-    { "t": "El mercado descuenta dos subidas de 25 pb en enero y marzo; el 10 años llega al 5,10 %, máximo en casi 4 semanas", "v": "10A 5,07 %", "dir": "dn" },
-    { "t": "Segundo día de caídas en las tecnológicas: Alphabet ≈ −1,5 %, Nvidia −1,2 % (≈ −25 % en el año), Micron −4,5 %", "v": "tech", "dir": "dn" },
-    { "t": "EE. UU. ataca un astillero naval en Cuba; las aerolíneas y cruceros caen", "v": "Cuba", "dir": "dn" },
-    { "t": "Asia, a la baja con los chips coreanos: Kospi > −1,5 % (Samsung ≈ −2,8 %), Nikkei > −0,3 %", "v": "Asia", "dir": "dn" },
-    { "t": "Mañana: peticiones de subsidio por desempleo y última sesión del año; el viernes, mercado cerrado", "v": "agenda", "dir": "" }
+    { "t": "Actas de la Fed duras: casi todos esperan más subidas en 2027; un par ven posibles movimientos de más de 25 pb; dos votantes habrían apoyado 50 pb en diciembre", "v": "Fed", "dir": "dn" },
+    { "t": "Probabilidad de subida en enero: 85 % (63 % hace un mes)", "v": "enero", "dir": "dn" },
+    { "t": "Nvidia cae un 2,5 % y acumula ≈ −27 % en el año; mañana entra en vigor la restricción de exportación de chips a China", "v": "NVDA −2,5 %", "dir": "dn" },
+    { "t": "El dólar marca máximos de 22 meses (DXY 107,02); el 30 años, en el 5,47 %", "v": "DXY", "dir": "dn" },
+    { "t": "La ciberseguridad, al alza: Okta +4,8 %, CrowdStrike +3,4 %, Palo Alto +3 %", "v": "ciber", "dir": "up" },
+    { "t": "Hoy, última sesión de 2026: bolsa en horario normal; los bonos cierran a las 20:00 y los futuros de CME a las 23:00 Madrid; mañana, cerrado", "v": "horario", "dir": "" }
   ],
-  "noticias_nota": "Futuro del Nasdaq 100: Goodreturns da ≈ 28.078,75 (+59 puntos, +0,21 %) hacia las 12:23 IST (07:53 Madrid). El cierre del martes es una estimación a partir de esa cotización.",
+  "noticias_nota": "No he encontrado una cotización nocturna del futuro del Nasdaq 100 para hoy. El cierre de ayer es una estimación propia (cierre del martes ≈ 28.020 menos la caída del Nasdaq, −0,83 %). Compruébalo en tu gráfico.",
   "estructura": {
-    "h4": "Lateral con sesgo alcista. Tras el máximo de ≈ 28.272 del jueves 24, dos sesiones de recogida de beneficios llevaron al contrato de marzo a ≈ 28.020 (estimado), justo en el soporte de 28.000. Sigue la estructura de mínimos crecientes desde el giro de diciembre, pero se forman máximos decrecientes de corto plazo. Clave: 27.800–28.000 (soporte) y 28.272–28.279 (resistencia).",
-    "h1": "Rebote nocturno leve (+0,21 %) desde 28.000. Las actas de la Fed (20:00) marcarán la ruptura del rango 27.800–28.279. Máx./mín. nocturnos: —."
+    "h4": "Corrección en curso. Tras el máximo de ≈ 28.272 del jueves 24, tres sesiones de caídas con máximos decrecientes llevan al contrato de marzo a la zona de 27.800 (estimado). Perder 28.000 debilita la estructura alcista del giro de diciembre. Si cae también 27.800, el siguiente soporte es 27.500; solo un cierre de 4H bajo 27.500 confirmaría que el giro se ha agotado.",
+    "h1": "Bajista de corto plazo: máximos y mínimos decrecientes desde el día 24. Resistencia en 28.000 (antiguo soporte) y soporte en 27.500. Máx./mín. nocturnos: —."
   },
   "fuerza": [
-    { "n": "Moderna (mar.)", "v": "+6,9 %", "pct": 100, "dir": "up" },
-    { "n": "Okta (mar.)", "v": "+5 %", "pct": 72, "dir": "up" },
-    { "n": "Futuro NQ (07:53)", "v": "+0,21 %", "pct": 3, "dir": "up" },
-    { "n": "Dow (mar.)", "v": "−0,05 %", "pct": 1, "dir": "dn" },
-    { "n": "Nikkei (hoy)", "v": "> −0,3 %", "pct": 4, "dir": "dn" },
-    { "n": "Nasdaq (mar.)", "v": "−0,61 %", "pct": 9, "dir": "dn" },
-    { "n": "Nvidia (mar.)", "v": "−1,2 %", "pct": 17, "dir": "dn" },
-    { "n": "Kospi (hoy)", "v": "> −1,5 %", "pct": 22, "dir": "dn" },
-    { "n": "Anthropic (mar.)", "v": "−2,5 %", "pct": 36, "dir": "dn" },
-    { "n": "Micron (mar.)", "v": "−4,5 %", "pct": 65, "dir": "dn" },
-    { "n": "Astera Labs (mar.)", "v": "−5,3 %", "pct": 77, "dir": "dn" }
+    { "n": "Rubrik (mié.)", "v": "+10,17 %", "pct": 100, "dir": "up" },
+    { "n": "Okta (mié.)", "v": "+4,8 %", "pct": 47, "dir": "up" },
+    { "n": "CrowdStrike (mié.)", "v": "+3,4 %", "pct": 33, "dir": "up" },
+    { "n": "Palo Alto (mié.)", "v": "+3 %", "pct": 29, "dir": "up" },
+    { "n": "VIX (mié.)", "v": "+8,17 %", "pct": 80, "dir": "up" },
+    { "n": "Nasdaq (mié.)", "v": "−0,83 %", "pct": 8, "dir": "dn" },
+    { "n": "Apple (mié.)", "v": "−1 %", "pct": 10, "dir": "dn" },
+    { "n": "Russell 2000 (mié.)", "v": "−1,5 %", "pct": 15, "dir": "dn" },
+    { "n": "META (mié.)", "v": "−2,34 %", "pct": 23, "dir": "dn" },
+    { "n": "Nvidia (mié.)", "v": "−2,53 %", "pct": 25, "dir": "dn" },
+    { "n": "WTI (mié.)", "v": "−3,26 %", "pct": 32, "dir": "dn" }
   ],
-  "fuerza_nota": "Martes: AP (Post-Gazette) y Goodreturns. Asia: Goodreturns, sesión en curso.",
+  "fuerza_nota": "Miércoles: Eurasia Business News y Qanvo.",
   "niveles": [
-    { "n": "Resistencia 2 · nivel redondo", "v": "28.500", "tipo": "r" },
-    { "n": "Resistencia 1 · máx. del jueves 24 (aprox.) / extensión Proptraderz", "v": "28.272–28.279", "tipo": "r" },
-    { "n": "Precio premarket (07:53)", "v": "≈ 28.079", "tipo": "precio" },
-    { "n": "Cierre del martes (estimado)", "v": "≈ 28.020", "tipo": "ref" },
-    { "n": "Soporte 1 · nivel redondo", "v": "28.000", "tipo": "s" },
-    { "n": "Soporte 2 · máx. decreciente previo (contrato de dic.)", "v": "27.810–27.838", "tipo": "s" },
-    { "n": "Soporte 3 · nivel redondo", "v": "27.500", "tipo": "s" }
+    { "n": "Resistencia 2 · máx. del jueves 24 (aprox.)", "v": "28.272–28.279", "tipo": "r" },
+    { "n": "Resistencia 1 · nivel redondo (antiguo soporte)", "v": "28.000", "tipo": "r" },
+    { "n": "Cierre del miércoles (estimado) / precio aprox.", "v": "≈ 27.790", "tipo": "precio" },
+    { "n": "Soporte 1 · máx. decreciente previo (contrato de dic.)", "v": "27.810–27.838", "tipo": "s" },
+    { "n": "Soporte 2 · nivel redondo", "v": "27.500", "tipo": "s" },
+    { "n": "Soporte 3 · nivel redondo", "v": "27.000", "tipo": "s" }
   ],
-  "niveles_nota": "No he encontrado niveles publicados del contrato de marzo (MNQH27). 28.000, 28.500 y 27.500 son niveles redondos; 28.279 y 27.810–27.838, niveles orientativos de Proptraderz (contrato de diciembre). RSI: —.",
+  "niveles_nota": "No he encontrado niveles publicados ni cotización nocturna del contrato de marzo (MNQH27). El precio (≈ 27.790) es una estimación: compruébalo en tu gráfico antes de operar. Niveles redondos y orientativos de Proptraderz (contrato de diciembre). RSI: —.",
   "escenarios": {
-    "principal": { "titulo": "Escenario principal · rango hasta las actas", "dir": "", "texto": "Sesión de poco volumen entre 27.800 y 28.279 hasta las 20:00. Si las actas no añaden dureza a lo que ya se descuenta (subidas en enero y marzo), el soporte de 28.000 aguanta y el precio vuelve a 28.272.", "gatillo": "Gatillo: rechazo alcista en 27.800–28.000 o cierre de 30 min sobre 28.279 tras las actas" },
-    "alternativo": { "titulo": "Alternativo · actas duras", "dir": "dn", "texto": "Si las actas apuntan a más de dos subidas o a una postura más agresiva, el 10 años supera el 5,10 % y el precio pierde 27.800 hacia 27.500.", "gatillo": "Gatillo: cierre de 30 min bajo 27.800" },
-    "invalidacion": "Invalidación: cierre de 4H bajo 27.500 pondría en duda el giro alcista (→ 27.000); cierre diario sobre 28.500 abre continuación."
+    "principal": { "titulo": "Escenario principal · último día con poco volumen, presión bajista", "dir": "dn", "texto": "Tras las actas duras y el dólar en máximos, el precio no recupera 28.000 y se mueve entre 27.500 y 28.000 en una sesión de cierre de año con poco volumen. Posibles ventas por motivos fiscales o de cierre de año.", "gatillo": "Gatillo: rechazo en 28.000 o cierre de 30 min bajo 27.800 tras la apertura (15:30)" },
+    "alternativo": { "titulo": "Alternativo · rebote de última hora (Santa Claus)", "dir": "up", "texto": "Tras tres días de caídas, compras de cierre de año y una cobertura de cortos devuelven el precio sobre 28.000, hacia 28.272.", "gatillo": "Gatillo: cierre de 30 min sobre 28.000" },
+    "invalidacion": "Invalidación: cierre de 4H bajo 27.500 confirmaría el agotamiento del giro (→ 27.000); cierre de 4H sobre 28.279 lo reactivaría."
   },
   "intermercado": [
-    { "n": "Brent", "v": "≈ 89,4", "c": "−0,9 % ayer · WTI ≈ 78–79", "dir": "dn" },
-    { "n": "Bono 10A EE. UU.", "v": "≈ 5,06–5,07 %", "c": "máximo intradía 5,10 %", "dir": "up" },
-    { "n": "Oro", "v": "—", "c": "—", "dir": "" },
-    { "n": "USD/JPY", "v": "—", "c": "dólar firme", "dir": "up" },
-    { "n": "VIX", "v": "—", "c": "—", "dir": "" },
-    { "n": "Bitcoin", "v": "—", "c": "—", "dir": "" }
+    { "n": "Brent", "v": "≈ 87,03", "c": "−2,62 % ayer · WTI 76,36 (−3,26 %)", "dir": "dn" },
+    { "n": "Bono 10A EE. UU.", "v": "≈ 5,06 %", "c": "2A 4,85 % · 30A 5,47 %", "dir": "" },
+    { "n": "Oro", "v": "≈ 3.522", "c": "−0,57 % ayer", "dir": "dn" },
+    { "n": "Dólar (DXY)", "v": "107,02", "c": "máximo de 22 meses", "dir": "up" },
+    { "n": "VIX", "v": "16,82", "c": "+8,17 % ayer", "dir": "up" },
+    { "n": "Bitcoin", "v": "≈ 48.898", "c": "+0,3 % (mediodía de ayer)", "dir": "up" }
   ],
-  "globales": "Asia a la baja con los chips: Kospi > −1,5 % (Samsung ≈ −2,8 %), Nikkei > −0,3 %; Tencent ≈ −2,2 % (en la sesión previa). Europa abre a las 09:00.",
+  "globales": "Asia: no he encontrado los cierres de hoy. Kospi ≈ +23 % en 2026. Muchas bolsas asiáticas y europeas tienen sesión reducida o cierran hoy por Nochevieja.",
   "agenda": [
-    { "h": "15:30", "e": "Apertura de Wall Street", "imp": "medio" },
-    { "h": "20:00", "e": "Actas del FOMC de diciembre (hora habitual)", "imp": "alto" },
-    { "h": "31 dic", "e": "Peticiones de subsidio por desempleo (14:30); última sesión del año (bolsa en horario normal; los bonos suelen cerrar antes)", "imp": "medio" },
-    { "h": "1 ene", "e": "Año Nuevo: mercado cerrado", "imp": "medio" }
+    { "h": "14:30", "e": "Peticiones semanales de subsidio por desempleo (est. ≈ 188.000)", "imp": "medio" },
+    { "h": "15:30", "e": "Apertura de Wall Street (horario normal)", "imp": "medio" },
+    { "h": "20:00", "e": "Cierre anticipado del mercado de bonos (14:00 ET, recomendación SIFMA)", "imp": "bajo" },
+    { "h": "22:00", "e": "Cierre de Wall Street: última sesión de 2026", "imp": "medio" },
+    { "h": "23:00", "e": "Cierre de los futuros de CME (17:00 ET), sin sesión nocturna", "imp": "medio" },
+    { "h": "1 ene", "e": "Año Nuevo: mercado cerrado; entra en vigor la restricción de exportación de chips a China", "imp": "alto" },
+    { "h": "3 ene", "e": "Reapertura de Globex (domingo, 18:00 ET / 00:00 Madrid del lunes)", "imp": "bajo" }
   ],
-  "resultados": "Esta semana: no hay resultados relevantes del Nasdaq 100.",
+  "resultados": "Hoy: no hay resultados relevantes del Nasdaq 100.",
   "pesados": [
-    { "t": "NVDA", "v": "−1,2 %", "dir": "dn" },
-    { "t": "AAPL", "v": "—", "dir": "" },
-    { "t": "MSFT", "v": "ligeramente a la baja", "dir": "dn" },
+    { "t": "NVDA", "v": "−2,53 %", "dir": "dn" },
+    { "t": "AAPL", "v": "−1 %", "dir": "dn" },
+    { "t": "MSFT", "v": "—", "dir": "" },
     { "t": "AMZN", "v": "—", "dir": "" },
-    { "t": "META", "v": "≈ −1 %", "dir": "dn" },
-    { "t": "GOOGL", "v": "−1,4 / −1,6 %", "dir": "dn" },
+    { "t": "META", "v": "−2,34 %", "dir": "dn" },
+    { "t": "GOOGL", "v": "−1,23 %", "dir": "dn" },
     { "t": "TSLA", "v": "—", "dir": "" },
-    { "t": "AVGO", "v": "> −1,5 %", "dir": "dn" }
+    { "t": "AVGO", "v": "−1,1 %", "dir": "dn" }
   ],
-  "pesados_nota": "Martes: AP (Post-Gazette) y Goodreturns; difieren ligeramente en Alphabet. Sin datos de Apple, Amazon ni Tesla. Premarket: —.",
+  "pesados_nota": "Miércoles: Eurasia Business News y Qanvo. Sin datos de Microsoft, Amazon ni Tesla. Premarket: —.",
   "analisis": {
     "swing": {
-      "dir": "up",
+      "dir": "dn",
       "marco": "Diario / 4H · días a semanas",
-      "titulo": "Alcista con cautela: el soporte de 28.000, a prueba",
-      "texto": "Dos días de recogida de beneficios llevan el precio al soporte. Mientras no haya cierre de 4H bajo 27.500, la estructura del giro de diciembre sigue en pie. Las actas de hoy y los rendimientos (5,07 %) son el gran riesgo. Mejor no añadir hasta después de las actas.",
-      "entrada": "27.800–28.000 (giro alcista en 4H, después de las actas)",
-      "stop": "Cierre de 4H bajo 27.500",
-      "objetivos": ["28.279", "28.500", "—"],
-      "alternativa": "Alternativa bajista: cierre diario bajo 27.500 → corrección hacia 27.000."
+      "titulo": "En pausa: esperar a enero; vigilar 27.500",
+      "texto": "Las actas duras y tres días de caídas han roto el soporte de 28.000. Si llevas largos desde 27.800–28.000, el stop sigue en el cierre de 4H bajo 27.500. Para posiciones nuevas, mejor esperar a la primera semana de enero, con más volumen: un rebote sobre 28.000 reactivaría los largos; un cierre bajo 27.500 abriría cortos hacia 27.000.",
+      "entrada": "Sin entrada nueva hoy (esperar a enero)",
+      "stop": "Largos existentes: cierre de 4H bajo 27.500",
+      "objetivos": ["28.000", "28.279", "—"],
+      "alternativa": "Cierre diario bajo 27.500 → sesgo bajista de swing hacia 27.000 y 26.765."
     },
     "intradia": {
-      "dir": "",
+      "dir": "dn",
       "marco": "15 min / 30 min · solo hoy",
-      "titulo": "Rango hasta las 20:00; operar la reacción a las actas",
-      "texto": "Por la mañana y la tarde, rango estrecho: largos solo con rechazo en 27.800–28.000. Sin posiciones nuevas entre las 19:45 y las 20:15. Tras las actas: cierre de 30 min sobre 28.279 → largo; cierre de 30 min bajo 27.800 → corto.",
-      "entrada": "Largo: rechazo en 27.800–28.000 o ruptura de 28.279 · Corto: ruptura de 27.800",
-      "stop": "Largo: 27.740 / 28.200 · Corto: 27.880",
-      "objetivos": ["Largo: 28.272 / 28.400", "Corto: 27.650 / 27.500", "—"],
-      "alternativa": "Si las actas no mueven el precio fuera del rango, no operar."
+      "titulo": "Último día: vender el rechazo en 28.000 con tamaño mínimo",
+      "texto": "Sesión de fin de año con poco volumen y movimientos erráticos. Plan: vender un rebote a 28.000 con rechazo en 15 min, o la ruptura de 27.800 con cierre de 30 min. Cerrar todo antes de las 21:45: mañana no hay mercado y el fin de semana es largo.",
+      "entrada": "28.000 (rechazo en 15 min) o ruptura de 27.800",
+      "stop": "28.070 (o 27.880 si se entra en la ruptura)",
+      "objetivos": ["27.700", "27.600", "27.500"],
+      "alternativa": "Si el precio cierra 30 min sobre 28.000, largos tácticos hacia 28.150 y 28.272."
     },
-    "nota": "Análisis propio a partir de niveles redondos, niveles de Proptraderz del contrato de diciembre (orientativos) y la estructura de price action. No incluye tamaño de posición ni gestión de riesgo personal."
+    "nota": "Análisis propio a partir de niveles redondos, niveles de Proptraderz del contrato de diciembre (orientativos) y la estructura de price action. Precio estimado: confirmar en el gráfico. No incluye tamaño de posición ni gestión de riesgo personal."
   },
-  "aviso_horario": "Fin de año: mañana, jueves 31 de diciembre, la bolsa abre en horario normal (el mercado de bonos suele cerrar antes). El viernes 1 de enero, Año Nuevo, está cerrada.",
+  "aviso_horario": "Nochevieja: la bolsa abre en horario normal (15:30–22:00 Madrid); los bonos cierran a las 20:00 y los futuros de CME a las 23:00, sin sesión nocturna. Mañana, viernes 1 de enero, Año Nuevo, mercado cerrado. Globex reabre el domingo 3 a las 18:00 ET (00:00 Madrid del lunes).",
   "fuentes": [
-    { "n": "AP vía Post-Gazette (cierre del martes, movimientos, petróleo, bonos)", "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/" },
-    { "n": "Goodreturns (futuros, cierres, Fed, Asia, pesados)", "url": "https://www.goodreturns.in/news/us-stock-market-today-december-30-fed-minutes-futures-will-dow-jones-nasdaq-s-p-500-fall-for-3rd-day-1557115.html" },
+    { "n": "Eurasia Business News (cierre del miércoles, actas, pesados, materias primas, agenda)", "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/" },
+    { "n": "Qanvo (actas, VIX, bonos, pesados)", "url": "https://qanvo.app/briefings/2026-12-30/after-close" },
+    { "n": "QuantVPS (horarios de Nochevieja)", "url": "https://www.quantvps.com/market-hours/new-years-eve" },
     { "n": "Proptraderz (niveles del futuro NQ, contrato de dic.)", "url": "https://www.proptraderz.com/nq-daily-trade-plan-2026-11-26-27/" }
   ]
 };
