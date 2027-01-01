@@ -1,14 +1,12 @@
 /* Datos del panel. La tarea diaria reescribe SOLO este fichero. */
 window.PANEL = {
-  "fecha": "Jueves 31 de diciembre de 2026",
-  "actualizado": "08:07 (Madrid)",
+  "fecha": "Viernes 1 de enero de 2027",
+  "actualizado": "08:06 (Madrid)",
   "contrato": "MNQH27",
   "contrato_nombre": "Micro E-mini Nasdaq-100 · marzo 2027",
   "horas": [
-    { "n": "Paro semanal", "v": "14:30" },
-    { "n": "Apertura cash", "v": "15:30" },
-    { "n": "Cierre bonos", "v": "20:00" },
-    { "n": "Cierre cash", "v": "22:00" }
+    { "n": "Mercado", "v": "Cerrado (Año Nuevo)" },
+    { "n": "Reapertura", "v": "Lunes 4 ene" }
   ],
   "precio": {
     "premarket": "— (sin cotización nocturna en mis fuentes)",
@@ -131,7 +129,7 @@ window.PANEL = {
     },
     "nota": "Análisis propio a partir de niveles redondos, niveles de Proptraderz del contrato de diciembre (orientativos) y la estructura de price action. Precio estimado: confirmar en el gráfico. No incluye tamaño de posición ni gestión de riesgo personal."
   },
-  "aviso_horario": "Nochevieja: la bolsa abre en horario normal (15:30–22:00 Madrid); los bonos cierran a las 20:00 y los futuros de CME a las 23:00, sin sesión nocturna. Mañana, viernes 1 de enero, Año Nuevo, mercado cerrado. Globex reabre el domingo 3 a las 18:00 ET (00:00 Madrid del lunes).",
+  "aviso_horario": "🎆 Hoy, viernes 1 de enero de 2027, Año Nuevo: Wall Street y los futuros de CME están cerrados. No hay sesión ni datos. Globex reabre el domingo 3 a las 18:00 ET (00:00 Madrid del lunes) y la bolsa, el lunes 4 de enero. Hoy entra en vigor la restricción de exportación de chips de IA a China. El resto del panel es el del jueves 31 por la mañana, antes de la última sesión de 2026.",
   "fuentes": [
     { "n": "Eurasia Business News (cierre del miércoles, actas, pesados, materias primas, agenda)", "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/" },
     { "n": "Qanvo (actas, VIX, bonos, pesados)", "url": "https://qanvo.app/briefings/2026-12-30/after-close" },
