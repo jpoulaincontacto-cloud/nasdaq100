@@ -76,15 +76,40 @@ window.PANEL = {
     "alternativo": { "titulo": "Alternativo · rebote de última hora (Santa Claus)", "dir": "up", "texto": "Tras tres días de caídas, compras de cierre de año y una cobertura de cortos devuelven el precio sobre 28.000, hacia 28.272.", "gatillo": "Gatillo: cierre de 30 min sobre 28.000" },
     "invalidacion": "Invalidación: cierre de 4H bajo 27.500 confirmaría el agotamiento del giro (→ 27.000); cierre de 4H sobre 28.279 lo reactivaría."
   },
-  "intermercado": [
-    { "n": "Brent", "v": "≈ 87,03", "c": "−2,62 % ayer · WTI 76,36 (−3,26 %)", "dir": "dn" },
-    { "n": "Bono 10A EE. UU.", "v": "≈ 5,06 %", "c": "2A 4,85 % · 30A 5,47 %", "dir": "" },
-    { "n": "Oro", "v": "≈ 3.522", "c": "−0,57 % ayer", "dir": "dn" },
-    { "n": "Dólar (DXY)", "v": "107,02", "c": "máximo de 22 meses", "dir": "up" },
-    { "n": "VIX", "v": "16,82", "c": "+8,17 % ayer", "dir": "up" },
-    { "n": "Bitcoin", "v": "≈ 48.898", "c": "+0,3 % (mediodía de ayer)", "dir": "up" }
-  ],
-  "globales": "Asia: no he encontrado los cierres de hoy. Kospi ≈ +23 % en 2026. Muchas bolsas asiáticas y europeas tienen sesión reducida o cierran hoy por Nochevieja.",
+  "posicionamiento": {
+    "cot": {
+      "fecha": "CFTC · datos del lunes 28 dic",
+      "grupos": [
+        { "n": "Gestoras", "d": "Asset managers · dinero lento", "neto": "+75.383", "cambio": "+970", "pct": 71, "dir": "up", "dir_cambio": "up" },
+        { "n": "Fondos apalancados", "d": "Leveraged funds · hedge funds", "neto": "−14.115", "cambio": "−338", "pct": 79, "dir": "dn", "dir_cambio": "dn" },
+        { "n": "Dealers", "d": "Bancos · suelen ser contrapartida", "neto": "−64.260", "cambio": "+2.579", "pct": 35, "dir": "dn", "dir_cambio": "up" },
+        { "n": "Pequeños operadores", "d": "No declarables", "neto": "+9.448", "cambio": "−936", "pct": 47, "dir": "up", "dir_cambio": "dn" }
+      ],
+      "sesgo": "Fondo neutral-alcista",
+      "sesgo_dir": "up",
+      "sesgo_nota": "Sin extremos: el COT no da señal de giro",
+      "lectura": "Las gestoras siguen claramente largas y estables, el apoyo de fondo del índice. Los hedge funds están ligeramente cortos: pasaron de largos a cortos con el vencimiento de diciembre, que recortó el interés abierto un 23 %, y apenas se han movido desde entonces. Si el precio recupera resistencias, esos cortos pueden alimentar la subida al cerrarse.",
+      "nota": "Futuros del Nasdaq 100 (NQ + MNQ), posiciones netas en contratos. Percentil: posición neta frente a los últimos 3 años (0 = la más corta, 100 = la más larga). Próximo informe: lunes 4 ene, 21:30 (datos del miércoles 30). La CFTC publica los miércoles y viernes a las 21:30 (Madrid)."
+    },
+    "opciones": {
+      "fecha": "Cierre jue 31 dic · vencimiento 15 ene",
+      "metricas": [
+        { "n": "Gamma neta", "v": "−3,06 MM $", "c": "negativa: más volatilidad", "dir": "dn" },
+        { "n": "Ratio put/call", "v": "1,10", "c": "cobertura alta, sin pánico", "dir": "" },
+        { "n": "Rango esperado", "v": "± 640 pts", "c": "±2,3 % hasta el vie 8", "dir": "" }
+      ],
+      "niveles": [
+        { "n": "Call wall por interés abierto · techo lejano", "ref": "QQQ 700", "v": "29.065", "tipo": "r" },
+        { "n": "Call wall por gamma · freno de subidas", "ref": "QQQ 680", "v": "28.235", "tipo": "r" },
+        { "n": "Max pain · imán al vencimiento del 15 ene", "ref": "QQQ 667", "v": "27.695", "tipo": "ref" },
+        { "n": "Cierre del jueves 31 (estimado)", "ref": "", "v": "≈ 27.520", "tipo": "precio" },
+        { "n": "Put wall por gamma · colchón de caídas", "ref": "QQQ 650", "v": "26.990", "tipo": "s" },
+        { "n": "Put wall por interés abierto · suelo lejano", "ref": "QQQ 600", "v": "24.915", "tipo": "s" }
+      ],
+      "lectura": "El call wall de 28.235 coincide con la resistencia de 28.196 (máximo del miércoles) y el max pain de 27.695 con el soporte de 27.635. Con gamma negativa, los dealers amplifican los movimientos: si pierde 27.635, la caída puede acelerarse hacia el put wall de 26.990.",
+      "nota": "Niveles de opciones del QQQ convertidos con el cierre del índice (×41,14) y la diferencia estimada del contrato de marzo (+0,9 %). Son aproximados: úsalos como zonas, no como precios exactos."
+    }
+  },
   "agenda": [
     { "h": "14:30", "e": "Peticiones semanales de subsidio por desempleo (est. ≈ 188.000)", "imp": "medio" },
     { "h": "15:30", "e": "Apertura de Wall Street (horario normal)", "imp": "medio" },
@@ -131,6 +156,9 @@ window.PANEL = {
   },
   "aviso_horario": "🎆 Hoy, viernes 1 de enero de 2027, Año Nuevo: Wall Street y los futuros de CME están cerrados. No hay sesión ni datos. Globex reabre el domingo 3 a las 18:00 ET (00:00 Madrid del lunes) y la bolsa, el lunes 4 de enero. Hoy entra en vigor la restricción de exportación de chips de IA a China. El resto del panel es el del jueves 31 por la mañana, antes de la última sesión de 2026.",
   "fuentes": [
+    { "n": "CFTC Traders in Financial Futures (vía Qentari)", "url": "https://research.qentari.com/cot/nq" },
+    { "n": "OptionsMatrixPro (muros y max pain del QQQ)", "url": "https://www.optionsmatrixpro.com/options/qqq" },
+    { "n": "OptionCharts (gamma neta del QQQ)", "url": "https://optioncharts.io/options/QQQ/gamma-exposure" },
     { "n": "Eurasia Business News (cierre del miércoles, actas, pesados, materias primas, agenda)", "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/" },
     { "n": "Qanvo (actas, VIX, bonos, pesados)", "url": "https://qanvo.app/briefings/2026-12-30/after-close" },
     { "n": "QuantVPS (horarios de Nochevieja)", "url": "https://www.quantvps.com/market-hours/new-years-eve" },

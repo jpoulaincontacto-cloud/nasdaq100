@@ -68,6 +68,15 @@ header.top h1 small{color:var(--muted);font-weight:400;font-size:.6em}
 footer{display:flex;flex-direction:column;gap:10px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.6}
 footer p{margin:0}
 .err{padding:20px;border:1px solid var(--dn);border-radius:10px;color:var(--soft)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.badge{font-size:12px;color:var(--muted);border:1px solid #343E4C;border-radius:999px;padding:3px 10px}
+.chipb{font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:6px;padding:4px 10px;color:var(--soft)}
+.chipb.up{color:var(--up);border-color:#1E3540}.chipb.dn{color:var(--dn);border-color:#3A2A1E}
+.cot{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,.9fr) minmax(0,1.2fr);gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line2)}
+.cot-h{padding:0 0 6px;border-bottom:1px solid var(--line)}
+.cot p{margin:0}.cot-n{font-size:14px;font-weight:600}.cot-v{font-size:16px;font-weight:600;text-align:right}.cot-c{font-size:14px;text-align:right}
+.pctl{display:flex;align-items:center;gap:8px}.pctl .track{flex:1;height:8px;background:var(--panel2);border-radius:3px;overflow:hidden}.pctl .fill{height:8px;border-radius:3px}.pctl span{font-size:13px;color:var(--soft);min-width:26px;text-align:right}
+@media (max-width:520px){.cot{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,.8fr)}.cot .pctl,.cot-h p:last-child{grid-column:1/-1}}
 @media (max-width:520px){.card{padding:16px}.bar{grid-template-columns:90px minmax(0,1fr) 62px}}
 </style>
 </head>
@@ -191,11 +200,49 @@ footer p{margin:0}
     add(ec, sg, el('p', 'note', D.escenarios.invalidacion));
     add(app, add(r4, nv, ec));
 
-    // Intermercado + agenda
-    var r5 = el('div', 'flow');
-    var im = card('Intermercado');
-    var it = el('div', 'tiles'); D.intermercado.forEach(function (x) { add(it, tile(x.n, x.v, x.c, x.dir)); });
-    add(im, it, el('p', 'note', D.globales));
+    // Posicionamiento institucional: COT + opciones
+    if (D.posicionamiento) {
+      var PZ = D.posicionamiento, r5 = el('div', 'flow');
+      if (PZ.cot) {
+        var ct = card(null);
+        var h1c = el('div', 'head'); add(h1c, el('h2', null, 'Posicionamiento institucional · COT'), el('span', 'badge', PZ.cot.fecha || ''));
+        add(ct, h1c);
+        var gh = el('div', 'cot cot-h'); ['Grupo', 'Neto', 'Cambio', 'Percentil 3 años'].forEach(function (t, i) { var q = el('p', 'lbl', t); if (i === 1 || i === 2) q.style.textAlign = 'right'; add(gh, q); });
+        add(ct, gh);
+        (PZ.cot.grupos || []).forEach(function (g) {
+          var r = el('div', 'cot');
+          var nm = el('div'); add(nm, el('p', 'cot-n', g.n), el('p', 'note', g.d || ''));
+          var ne = el('p', 'mono cot-v ' + (g.dir || ''), g.neto);
+          var ch = el('p', 'mono cot-c ' + (g.dir_cambio || ''), g.cambio);
+          var pc = el('div', 'pctl'); var tr = el('div', 'track'); var fi = el('div', 'fill');
+          var v = Math.max(0, Math.min(100, Number(g.pct) || 0)); fi.style.width = v + '%'; fi.style.background = 'var(--sup)';
+          add(pc, add(tr, fi), el('span', 'mono', g.pct == null ? '—' : String(g.pct)));
+          add(ct, add(r, nm, ne, ch, pc));
+        });
+        var sb = el('div', 'head'); sb.style.justifyContent = 'flex-start';
+        add(sb, el('span', 'chipb ' + (PZ.cot.sesgo_dir || ''), PZ.cot.sesgo || ''), el('span', 'note', PZ.cot.sesgo_nota || ''));
+        add(ct, sb, el('p', 'txt', PZ.cot.lectura || ''), el('p', 'note', PZ.cot.nota || ''));
+        add(r5, ct);
+      }
+      if (PZ.opciones) {
+        var oc = card(null);
+        var h2o = el('div', 'head'); add(h2o, el('h2', null, 'Muros de opciones · QQQ → ' + D.contrato), el('span', 'badge', PZ.opciones.fecha || ''));
+        var om = el('div', 'tiles'); (PZ.opciones.metricas || []).forEach(function (x) { add(om, tile(x.n, x.v, x.c, x.dir)); });
+        var ol = el('div');
+        (PZ.opciones.niveles || []).forEach(function (x) {
+          var r = el('div', 'row' + (x.tipo === 'precio' ? ' precio' : ''));
+          var rt = el('span'); rt.style.cssText = 'display:flex;gap:14px;align-items:baseline';
+          if (x.ref) { var rf = el('span', 'mono', x.ref); rf.style.cssText = 'font-size:12px;color:var(--muted)'; add(rt, rf); }
+          var vv = el('span', 'mono', x.v); vv.style.cssText = 'font-weight:600;min-width:64px;text-align:right'; add(rt, vv);
+          add(ol, add(r, el('span', 'lvl-' + x.tipo, x.n), rt));
+        });
+        add(oc, h2o, om, ol, el('p', 'txt', PZ.opciones.lectura || ''), el('p', 'note', PZ.opciones.nota || ''));
+        add(r5, oc);
+      }
+      add(app, r5);
+    }
+
+    // Agenda
     var ag = card('Agenda de hoy (hora de Madrid)');
     var al = el('div');
     D.agenda.forEach(function (x) {
@@ -204,7 +251,7 @@ footer p{margin:0}
       add(r, hh, e, el('span', 'imp ' + x.imp, x.imp)); add(al, r);
     });
     add(ag, al, el('p', 'note', D.resultados));
-    add(app, add(r5, im, ag));
+    add(app, ag);
 
     // Pesos pesados
     var pp = card('Pesos pesados y chips · premarket');
