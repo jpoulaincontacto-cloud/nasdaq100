@@ -189,16 +189,8 @@ footer p{margin:0}
     add(fz, el('p', 'note', D.fuerza_nota));
     add(app, add(r3, es, fz));
 
-    // Niveles + escenarios
+    // Escenarios
     var r4 = el('div', 'flow');
-    var nv = card('Niveles clave');
-    var lv = el('div');
-    D.niveles.forEach(function (x) {
-      var r = row(x.n, x.v, x.tipo === 'precio' ? D.precio.dir : '', 'lvl-' + x.tipo);
-      if (x.tipo === 'precio') r.className = 'row precio';
-      add(lv, r);
-    });
-    add(nv, lv, el('p', 'note', D.niveles_nota));
     var ec = card('Escenarios para hoy', 'w2');
     var sg = el('div', 'scen');
     [D.escenarios.principal, D.escenarios.alternativo].forEach(function (x) {
@@ -206,7 +198,7 @@ footer p{margin:0}
       add(b, t, el('p', 'txt', x.texto), el('p', 'mono note', x.gatillo)); add(sg, b);
     });
     add(ec, sg, el('p', 'note', D.escenarios.invalidacion));
-    add(app, add(r4, nv, ec));
+    add(app, add(r4, ec));
 
     // Posicionamiento institucional: COT + opciones
     if (D.posicionamiento) {

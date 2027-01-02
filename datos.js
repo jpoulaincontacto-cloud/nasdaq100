@@ -62,15 +62,6 @@ window.PANEL = {
     { "n": "WTI (mié.)", "v": "−3,26 %", "pct": 32, "dir": "dn" }
   ],
   "fuerza_nota": "Miércoles: Eurasia Business News y Qanvo.",
-  "niveles": [
-    { "n": "Resistencia 2 · máx. del jueves 24 (aprox.)", "v": "28.272–28.279", "tipo": "r" },
-    { "n": "Resistencia 1 · nivel redondo (antiguo soporte)", "v": "28.000", "tipo": "r" },
-    { "n": "Cierre del miércoles (estimado) / precio aprox.", "v": "≈ 27.790", "tipo": "precio" },
-    { "n": "Soporte 1 · máx. decreciente previo (contrato de dic.)", "v": "27.810–27.838", "tipo": "s" },
-    { "n": "Soporte 2 · nivel redondo", "v": "27.500", "tipo": "s" },
-    { "n": "Soporte 3 · nivel redondo", "v": "27.000", "tipo": "s" }
-  ],
-  "niveles_nota": "No he encontrado niveles publicados ni cotización nocturna del contrato de marzo (MNQH27). El precio (≈ 27.790) es una estimación: compruébalo en tu gráfico antes de operar. Niveles redondos y orientativos de Proptraderz (contrato de diciembre). RSI: —.",
   "escenarios": {
     "principal": { "titulo": "Escenario principal · último día con poco volumen, presión bajista", "dir": "dn", "texto": "Tras las actas duras y el dólar en máximos, el precio no recupera 28.000 y se mueve entre 27.500 y 28.000 en una sesión de cierre de año con poco volumen. Posibles ventas por motivos fiscales o de cierre de año.", "gatillo": "Gatillo: rechazo en 28.000 o cierre de 30 min bajo 27.800 tras la apertura (15:30)" },
     "alternativo": { "titulo": "Alternativo · rebote de última hora (Santa Claus)", "dir": "up", "texto": "Tras tres días de caídas, compras de cierre de año y una cobertura de cortos devuelven el precio sobre 28.000, hacia 28.272.", "gatillo": "Gatillo: cierre de 30 min sobre 28.000" },
