@@ -76,6 +76,14 @@ footer p{margin:0}
 .cot-h{padding:0 0 6px;border-bottom:1px solid var(--line)}
 .cot p{margin:0}.cot-n{font-size:14px;font-weight:600}.cot-v{font-size:16px;font-weight:600;text-align:right}.cot-c{font-size:14px;text-align:right}
 .pctl{display:flex;align-items:center;gap:8px}.pctl .track{flex:1;height:8px;background:var(--panel2);border-radius:3px;overflow:hidden}.pctl .fill{height:8px;border-radius:3px}.pctl span{font-size:13px;color:var(--soft);min-width:26px;text-align:right}
+.verd{background:var(--panel2);border:1px solid #4A4226;border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.verd-g{border-color:#1F4A2A}.verd-r{border-color:#5C2A28}
+.verd-tag{font-size:22px;font-weight:800;letter-spacing:.02em;color:#0D1117;border-radius:8px;padding:6px 14px;background:#E8C468}
+.verd-g .verd-tag{background:#3FB950}.verd-r .verd-tag{background:#F85149}
+.verd-f{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line2);font-size:13px;color:var(--soft)}
+.verd-f:last-child{border-bottom:0}.verd-f b{color:var(--text)}.verd-s{font-weight:700;min-width:18px}
+.c-g{color:#3FB950}.c-r{color:#F85149}.c-a{color:#E8C468}
+.verd .scen{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.verd .scen p{margin:0;line-height:1.5;color:var(--soft)}
 @media (max-width:520px){.cot{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,.8fr)}.cot .pctl,.cot-h p:last-child{grid-column:1/-1}}
 @media (max-width:520px){.card{padding:16px}.bar{grid-template-columns:90px minmax(0,1fr) 62px}}
 </style>
@@ -237,6 +245,27 @@ footer p{margin:0}
           add(ol, add(r, el('span', 'lvl-' + x.tipo, x.n), rt));
         });
         add(oc, h2o, om, ol, el('p', 'txt', PZ.opciones.lectura || ''), el('p', 'note', PZ.opciones.nota || ''));
+        if (PZ.veredicto) {
+          var V = PZ.veredicto, est = V.estado === 'alcista' ? 'g' : (V.estado === 'bajista' ? 'r' : 'a');
+          var sym = { g: '▲', r: '▼', a: '■' };
+          var vb = el('div', 'verd verd-' + est);
+          var vh = el('div', 'head'); add(vh, el('p', 'lbl', 'Veredicto de posicionamiento'), el('span', 'mono note', 'puntuación ' + (V.puntuacion > 0 ? '+' : '') + V.puntuacion + ' (de −5 a +5)'));
+          var vm = el('div', 'head'); vm.style.justifyContent = 'flex-start';
+          add(vm, el('span', 'verd-tag', sym[est] + ' ' + (V.titulo || '')), el('span', 'txt', V.texto || ''));
+          var vf = el('div');
+          (V.factores || []).forEach(function (x) {
+            var k = x.s > 0 ? 'g' : (x.s < 0 ? 'r' : 'a');
+            var r = el('div', 'verd-f'); var sg = el('span', 'mono verd-s c-' + k, sym[k]);
+            var tx = el('span'); add(tx, el('b', null, x.n)); tx.appendChild(document.createTextNode(' · ' + x.t));
+            add(vf, add(r, sg, tx));
+          });
+          var vc = el('div', 'scen');
+          var pg = el('p', 'note'); add(pg, el('b', 'c-g', '▲ Pasa a verde (largos) ')); pg.appendChild(document.createTextNode(V.a_verde || ''));
+          var pr = el('p', 'note'); add(pr, el('b', 'c-r', '▼ Pasa a rojo (cortos) ')); pr.appendChild(document.createTextNode(V.a_rojo || ''));
+          add(vc, pg, pr);
+          add(vb, vh, vm, vf, vc, el('p', 'note', 'Cada factor suma +1 (▲), 0 (■) o −1 (▼). Con +2 o más, verde; con −2 o menos, rojo; entre medias, ámbar. Es un filtro de contexto, no una señal de entrada.'));
+          add(oc, vb);
+        }
         add(r5, oc);
       }
       add(app, r5);

@@ -108,6 +108,21 @@ window.PANEL = {
       ],
       "lectura": "El call wall de 28.235 coincide con la resistencia de 28.196 (máximo del miércoles) y el max pain de 27.695 con el soporte de 27.635. Con gamma negativa, los dealers amplifican los movimientos: si pierde 27.635, la caída puede acelerarse hacia el put wall de 26.990.",
       "nota": "Niveles de opciones del QQQ convertidos con el cierre del índice (×41,14) y la diferencia estimada del contrato de marzo (+0,9 %). Son aproximados: úsalos como zonas, no como precios exactos."
+    },
+    "veredicto": {
+      "estado": "neutral",
+      "titulo": "NEUTRAL",
+      "puntuacion": 1,
+      "texto": "Sin ventaja clara: ni largos ni cortos por posicionamiento. Opera solo tu price action.",
+      "factores": [
+        { "s": 1, "n": "Gestoras", "t": "largas y estables (percentil 71)" },
+        { "s": 0, "n": "Hedge funds", "t": "algo cortos, sin extremo: combustible si sube" },
+        { "s": -1, "n": "Gamma negativa", "t": "con el precio bajo 27.635, amplifica las caídas" },
+        { "s": 1, "n": "Max pain", "t": "27.695 por encima del precio: imán al alza hacia el 15 ene" },
+        { "s": 0, "n": "Put/call", "t": "1,10, normal: ni pánico ni euforia" }
+      ],
+      "a_verde": "Si recupera 27.695 y cierra 1H sobre 27.963: la gamma deja de jugar en contra.",
+      "a_rojo": "Si cierra 1H bajo 27.500: con gamma negativa, camino abierto hacia el put wall de 26.990."
     }
   },
   "agenda": [
